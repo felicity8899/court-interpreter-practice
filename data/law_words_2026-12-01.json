@@ -1,0 +1,1857 @@
+[
+  {
+    "word": "abandon",
+    "definition": "n. 放任；狂热\nvt. 遗弃；放弃",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "abduct",
+    "definition": "vt. 绑架；诱拐；使外展",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "abrogate",
+    "definition": "vt. 废除；取消",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "absolve",
+    "definition": "vt. 免除；赦免；宣告…无罪",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "abuse",
+    "definition": "n. 滥用；虐待；辱骂；弊端；恶习，陋习\nvt. 滥用；虐待；辱骂",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "abusive",
+    "definition": "adj. 辱骂的；滥用的；虐待的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "accessory",
+    "definition": "n. 配件；附件；[法] 从犯\nadj. 副的；同谋的；附属的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "accomplice",
+    "definition": "n. 同谋者，[法] 共犯",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "accuse",
+    "definition": "vt. 控告，指控；谴责；归咎于\nvi. 指责；控告",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "acquit",
+    "definition": "vt. 无罪释放；表现；脱卸义务和责任；清偿",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "acquittal",
+    "definition": "n. 赦免；无罪开释；履行；尽职；（债务等的）清偿",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "adjourn",
+    "definition": "vt. 推迟；使…中止；使…延期\nvi. 休会；延期；换地方",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "advocacy",
+    "definition": "n. 主张；拥护；辩护",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "advocate",
+    "definition": "n. 提倡者；支持者；律师\nvt. 提倡，主张，拥护",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "affidavit",
+    "definition": "n. 宣誓书",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "aggression",
+    "definition": "n. 侵略；进攻；侵犯；侵害",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "aggrieve",
+    "definition": "vt. 使悲痛；冒犯；侵害…的合法权利",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "aggrieved",
+    "definition": "v. 侵害，伤害（aggrieve的过去分词形式）；使悲痛\nadj. 受委屈的，愤愤不平的；权利受到不法侵害的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "alimony",
+    "definition": "n. [法] 赡养费；生活费",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "allege",
+    "definition": "vt. 宣称，断言；提出…作为理由",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "alleged",
+    "definition": "v. 宣称（allege的过去式和过去分词）；断言\nadj. 所谓的；声称的；被断言的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "amnesty",
+    "definition": "n. 大赦，特赦\nvt. 对…实行大赦",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "annul",
+    "definition": "vt. 取消；废除；宣告无效",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "appeal",
+    "definition": "n. 呼吁，请求；吸引力，感染力；上诉；诉诸裁判\nvt. 将…上诉，对…上诉\nvi. 呼吁，恳求；上诉；诉诸，求助；有吸引力，迎合爱好；（体育比赛中）诉诸裁判",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "appellant",
+    "definition": "n. 上诉人\nadj. 上诉的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "appellate",
+    "definition": "adj. 上诉的；受理上诉的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "apprehend",
+    "definition": "vt. 理解；逮捕；忧虑\nvi. 理解；担心",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "apprehension",
+    "definition": "n. 理解；恐惧；逮捕；忧惧",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "appropriation",
+    "definition": "n. 拨款；挪用",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "arbiter",
+    "definition": "n. [法] 仲裁者；裁决人",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "arbitrate",
+    "definition": "vt. 仲裁；公断",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "aspersion",
+    "definition": "n. 中伤，诽谤；洒水",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "assoil",
+    "definition": "v. 赦免，释放，补偿",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "attest",
+    "definition": "vt. 证明；证实；为…作证\nvi. 证明；作证",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "bail",
+    "definition": "n. 保释，保释人；保释金；杓\nvt. 保释，帮助某人脱离困境；往外舀水",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "banish",
+    "definition": "vt. 放逐；驱逐",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "bankrupt",
+    "definition": "n. [经] 破产者\nadj. 破产的\nvt. 使破产",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "bankruptcy",
+    "definition": "n. 破产",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "bar",
+    "definition": "n. 条，棒；酒吧；障碍；法庭\nprep. 除……外\nvt. 禁止；阻拦",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "barrister",
+    "definition": "n. 律师；（加拿大）出庭律师（等于arrister-at-law）；（英）（有资格出席高等法庭并辩护的）专门律师",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "bequeath",
+    "definition": "vt. 遗赠；把…遗赠给；把…传下去",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "bequest",
+    "definition": "n. 遗产；遗赠",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "besmirch",
+    "definition": "vt. 弄污；损害；诽谤",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "bilk",
+    "definition": "n. 诈骗；骗子；赖帐\nvt. 欺骗，诈骗；使受挫折；赖帐",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "birthright",
+    "definition": "n. 与生俱来的权利；长子继承权",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "blackmail",
+    "definition": "n. 勒索，敲诈；勒索所得之款\nvt. 勒索，敲诈",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "brand",
+    "definition": "n. 商标，牌子；烙印\nvt. 铭刻于，铭记；打烙印于；印…商标于",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "breach",
+    "definition": "n. 违背，违反；缺口\nvt. 违反，破坏；打破",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "bribe",
+    "definition": "n. 贿赂\nvt. 贿赂，收买\nvi. 行贿",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "bribery",
+    "definition": "n. [法] 贿赂；受贿；行贿",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "calumniate",
+    "definition": "vt. 诽谤；中伤；诬蔑",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "calumny",
+    "definition": "n. 诽谤；中伤；诬蔑",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "castigation",
+    "definition": "n. 惩罚；苛评；修订",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "caveat",
+    "definition": "n. 警告；中止诉讼手续的申请；货物出门概不退换；停止支付的广告",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "chancellor",
+    "definition": "n. 总理（德、奥等的）；（英）大臣；校长（美国某些大学的）；（英）大法官；（美）首席法官",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "chasten",
+    "definition": "vt. 惩罚；磨炼；抑制",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "chastened",
+    "definition": "vt. 惩罚；磨炼；抑制",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "chastise",
+    "definition": "vt. 惩罚；严惩；责骂",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "chastisement",
+    "definition": "n. 惩罚",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "civil",
+    "definition": "adj. 公民的；民间的；文职的；有礼貌的；根据民法的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "claim",
+    "definition": "n. 要求；声称；索赔；断言；值得\nvt. 要求；声称；需要；认领\nvi. 提出要求",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "codicil",
+    "definition": "n. 遗嘱的附录",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "codify",
+    "definition": "vt. 编纂；将...编成法典；编成法典",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "cognizance",
+    "definition": "n. 审理，审判管辖权；认知；标志",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "collateral",
+    "definition": "n. 抵押品；[法] 担保品；旁系亲属\nadj. 并行的；旁系的；附属的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "comeuppance",
+    "definition": "n. 因果报应，应得的惩罚",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "commandeer",
+    "definition": "vt. 征用；霸占，没收；强取",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "commandment",
+    "definition": "n. 戒律；法令",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "commit",
+    "definition": "vt. 犯罪，做错事；把...交托给；指派…作战；使…承担义务",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "commute",
+    "definition": "n. 通勤（口语）\nvt. 减刑；交换；用……交换；使……变成\nvi. （搭乘车、船等）通勤；代偿",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "compact",
+    "definition": "n. 合同，契约；小粉盒\nadj. 紧凑的，紧密的；简洁的\nvt. 使简洁；使紧密结合",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "compensate",
+    "definition": "vt. 补偿，赔偿；付报酬\nvi. 补偿，赔偿；抵消",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "compensation",
+    "definition": "n. 补偿；报酬；赔偿金",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "compensatory",
+    "definition": "adj. 补偿的，赔偿的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "competence",
+    "definition": "n. 能力，胜任；权限；作证能力；足以过舒适生活的收入",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "compromise",
+    "definition": "n. 妥协，和解；折衷\nvt. 妥协；危害\nvi. 妥协；让步",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "condemnation",
+    "definition": "n. 谴责；定罪；非难的理由；征用",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "condign",
+    "definition": "adj. 相当的；应得的（尤指惩罚）；适宜的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "confiscate",
+    "definition": "vt. 没收；充公；查抄\nadj. 被没收的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "conspire",
+    "definition": "vi. 共谋；协力\nvt. [法] 密谋策划",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "constitution",
+    "definition": "n. 宪法；体制；章程；构造；建立，组成；体格",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "constitutional",
+    "definition": "n. 保健散步；保健运动\nadj. 宪法的；本质的；体质上的；保健的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "contentious",
+    "definition": "adj. 诉讼的；有异议的，引起争论的；爱争论的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "contraband",
+    "definition": "n. 走私；走私货；战时禁运品（等于contraband of war）\nadj. 禁运的；非法买卖的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "contravene",
+    "definition": "vt. 抵触；违反；反驳；否认",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "contumacious",
+    "definition": "adj. 不听命令的；反抗法院命令的；顽固的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "contumacy",
+    "definition": "n. 拒不服从，抗命；藐视法庭",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "convention",
+    "definition": "n. 大会；[法] 惯例；[计] 约定；[法] 协定；习俗",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "convict",
+    "definition": "n. 罪犯\nvt. 证明…有罪；宣告…有罪",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "conviction",
+    "definition": "n. 定罪；确信；证明有罪；确信，坚定的信仰",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "copyright",
+    "definition": "n. 版权，著作权\nadj. 版权的；受版权保护的\nvt. 保护版权；为…取得版权",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "corrupt",
+    "definition": "adj. 腐败的，贪污的；堕落的\nvt. 使腐烂；使堕落，使恶化\nvi. 堕落，腐化；腐烂",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "corruption",
+    "definition": "n. 贪污，腐败；堕落",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "court",
+    "definition": "n. 法院；球场；朝廷；奉承\nvt. 招致（失败、危险等）；向…献殷勤；设法获得\nvi. 求爱",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "criminology",
+    "definition": "n. 犯罪学；刑事学",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "culpability",
+    "definition": "n. 可责；有过失；有罪",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "culpable",
+    "definition": "adj. 有罪的；该责备的；不周到的；应受处罚的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "culprit",
+    "definition": "n. 犯人，罪犯；被控犯罪的人",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "curator",
+    "definition": "n. 馆长；监护人；管理者",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "custodian",
+    "definition": "n. 管理人；监护人；保管人",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "custody",
+    "definition": "n. 保管；监护；拘留；抚养权",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "deceit",
+    "definition": "n. 欺骗；谎言；欺诈手段",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "deception",
+    "definition": "n. 欺骗，欺诈；骗术",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "deed",
+    "definition": "n. 行动；功绩；证书；[法] 契据\nvt. 立契转让",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "defalcate",
+    "definition": "vi. 盗用公款，挪用公款；贪污",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "defame",
+    "definition": "v. 诽谤；中伤",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "defend",
+    "definition": "vi. 保卫；防守\nvt. 辩护；防护",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "defendant",
+    "definition": "n. 被告\nadj. 辩护的；为自己辩护的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "defraud",
+    "definition": "vi. 进行诈骗（过去式defrauded，过去分词defrauded，现在分词defrauding，第三人称单数defrauds，名词defraudation）\nvt. 欺骗",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "delinquency",
+    "definition": "n. 行为不良，违法犯罪；失职，怠工",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "demise",
+    "definition": "n. 死亡，终止；转让；传位\nvt. 遗赠；禅让",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "deport",
+    "definition": "vt. 驱逐出境；举止；放逐",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "deportation",
+    "definition": "n. 驱逐出境；放逐",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "depose",
+    "definition": "vt. 免职；作证；废黜\nvi. 宣誓作证",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "deposit",
+    "definition": "n. 存款；押金；订金；保证金；沉淀物\nvt. 使沉积；存放\nvi. 沉淀",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "deposition",
+    "definition": "n. 沉积物；矿床；革职；[律]（在法庭上的）宣誓作证，证词",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "dereliction",
+    "definition": "n. 玩忽职守；抛弃物；遗弃",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "desertion",
+    "definition": "n. 遗弃；开小差；逃亡",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "detain",
+    "definition": "vt. 拘留；留住；耽搁",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "devise",
+    "definition": "n. 遗赠\nvt. 设计；想出；发明；图谋；遗赠给",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "disbar",
+    "definition": "vt. 剥夺律师资格",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "discipline",
+    "definition": "n. 学科；纪律；训练；惩罚\nvt. 训练，训导；惩戒",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "disproof",
+    "definition": "n. 反证；反驳；反证物；反驳的证据",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "dissolution",
+    "definition": "n. 分解，溶解；（议会等的）解散；（契约等的）解除；死亡",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "dock",
+    "definition": "n. 码头；船坞；被告席；尾巴的骨肉部分\nvt. 使靠码头；剪短\nvi. 入船坞",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "dossier",
+    "definition": "n. 档案，卷宗；病历表册",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "edict",
+    "definition": "n. 法令；布告",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "embargo",
+    "definition": "vt. 禁止出入港口；禁止或限制贸易；征用或扣押\nn. 禁令；禁止；封港令",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "embezzlement",
+    "definition": "n. 侵占；挪用；盗用",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "enact",
+    "definition": "vt. 颁布；制定法律；扮演；发生",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "encroachment",
+    "definition": "n. 侵入，侵犯；侵蚀",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "enjoin",
+    "definition": "vt. 命令；吩咐；嘱咐；禁止",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "entail",
+    "definition": "vt. 使需要，必需；承担；遗传给；蕴含\nn. 引起；需要；继承",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "entrench",
+    "definition": "vt. 确立，牢固；用壕沟围住；挖掘\nvi. 侵犯；挖掘壕沟",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "equity",
+    "definition": "n. 公平，公正；衡平法；普通股；抵押资产的净值",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "err",
+    "definition": "vi. 犯错；做错；犯罪；走上歧途",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "evict",
+    "definition": "vt. 驱逐；逐出",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "evidentiary",
+    "definition": "adj. 证据的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "exculpate",
+    "definition": "vt. 开脱；使无罪",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "exculpation",
+    "definition": "n. 辩解；使无罪",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "exculpatory",
+    "definition": "adj. 申明无罪的；辩解的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "expel",
+    "definition": "vt. 驱逐；开除",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "expulsion",
+    "definition": "n. 驱逐；开除",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "extort",
+    "definition": "vt. 敲诈；侵占；强求；牵强地引出",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "extradite",
+    "definition": "vt. 引渡；获取…的引渡",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "fabricate",
+    "definition": "vt. 制造；伪造；装配",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "fact-finding",
+    "definition": "n. 实情调查；调解\nadj. 实情调查的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "falsify",
+    "definition": "vt. 伪造；篡改；歪曲；证明...虚假\nvi. 撒谎",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "felon",
+    "definition": "n. [法] 重罪犯；瘭疽；恶棍",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "felony",
+    "definition": "n. 重罪",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "finable",
+    "definition": "adj. 应罚款的；可提炼的；可精制的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "foray",
+    "definition": "n. 涉足，初次尝试；突袭；侵略；攻击\nvi. 袭击\nvt. 劫掠",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "foreclose",
+    "definition": "vt. 阻止；排除；取消抵押品赎回权\nvi. 取消抵押品赎回权",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "foreman",
+    "definition": "n. 领班；陪审团主席",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "forensic",
+    "definition": "adj. 法院的；辩论的；适于法庭的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "forfeit",
+    "definition": "n. 罚金；没收物；丧失的东西\nvt. （因犯罪、失职、违约等）丧失（权利、名誉、生命等）\nadj. 因受罚而丧失的；被没收的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "forfeiture",
+    "definition": "n. （财产等的）没收；（权利、名誉等的）丧失",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "forge",
+    "definition": "n. 熔炉，锻铁炉；铁工厂\nvt. 伪造；锻造；前进\nvi. 伪造；做锻工；前进",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "forger",
+    "definition": "n. 铁匠；伪造者",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "forswear",
+    "definition": "vt. 发誓抛弃\nvi. 作伪证",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "forum",
+    "definition": "n. 论坛，讨论会；法庭；公开讨论的广场",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "gavel",
+    "definition": "n. （拍卖商、法官、议长用的）小木槌",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "graft",
+    "definition": "n. 移植；嫁接；渎职\nvt. 移植；嫁接；贪污\nvi. 移植；嫁接；贪污\nn. （非正式）脚踏实地地埋头苦干",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "grant",
+    "definition": "n. 拨款；[法] 授予物\nvt. 授予；允许；承认\nvi. 同意",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "grueling",
+    "definition": "n. 惩罚；劳累\nadj. 累垮人的；折磨人的\nv. 使极度疲劳；累垮（gruel的ing形式）",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "guarantee",
+    "definition": "n. 保证；担保；保证人；保证书；抵押品\nvt. 保证；担保",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "guilt",
+    "definition": "n. 犯罪，过失；内疚",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "guilty",
+    "definition": "adj. 有罪的；内疚的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "harass",
+    "definition": "vt. 使困扰；使烦恼；反复袭击",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "hearsay",
+    "definition": "n. 传闻，谣言\nadj. 传闻的，风闻的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "heir",
+    "definition": "n. [法] 继承人；后嗣；嗣子",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "homicide",
+    "definition": "n. 过失杀人；杀人犯",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "illegal",
+    "definition": "n. 非法移民，非法劳工\nadj. [法] 非法的；违法的；违反规则的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "illegitimate",
+    "definition": "n. 非嫡出子；庶子\nadj. 私生的；非法的；不合理的\nvt. 认做私生子；认为违法",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "illicit",
+    "definition": "adj. 违法的；不正当的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "impeach",
+    "definition": "n. 控告，检举；弹劾；怀疑\nvt. 弹劾；归咎；怀疑",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "impinge",
+    "definition": "vi. 撞击；侵犯\nvt. 撞击",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "implacable",
+    "definition": "adj. 不能安抚的；难和解的；不能缓和的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "imposture",
+    "definition": "n. 欺诈，欺骗；冒牌",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "impound",
+    "definition": "vt. 没收；拘留；将…关在圈中",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "impunity",
+    "definition": "n. 不受惩罚；无患；[法] 免罚",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "incarcerate",
+    "definition": "adj. 监禁的；禁闭的\nvt. 监禁；下狱；禁闭",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "incendiary",
+    "definition": "n. 燃烧弹；纵火犯，放火者；煽动者\nadj. 煽动的；放火的，纵火的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "incriminate",
+    "definition": "vt. 控告；暗示...有罪",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "inculpate",
+    "definition": "vt. 使连累；使负罪；控告",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "indemnify",
+    "definition": "vt. 赔偿；保护；使免于受罚",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "indemnity",
+    "definition": "n. 补偿，赔偿；保障；赔偿物",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "indentured",
+    "definition": "adj. 受契约束缚的\nv. 以契约约束；签订契约（indenture的过去分词）",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "indict",
+    "definition": "vt. 控告，起诉；[法] 揭发",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "indictment",
+    "definition": "n. 起诉书；控告",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "infliction",
+    "definition": "n. 施加；处罚，刑罚",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "informer",
+    "definition": "n. 告密者；通知者；控告人",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "infringe",
+    "definition": "vt. 侵犯；违反；破坏\nvi. 侵犯；侵害",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "infringement",
+    "definition": "n. 侵犯；违反",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "inherit",
+    "definition": "vt. 继承；遗传而得\nvi. 成为继承人",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "innocence",
+    "definition": "n. 清白，无罪；天真无邪",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "inquisition",
+    "definition": "n. 调查；宗教法庭；审讯",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "inquisitor",
+    "definition": "n. 检察官；询问者；审问者",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "insolvency",
+    "definition": "n. 破产，无力偿还；倒闭",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "insolvent",
+    "definition": "n. 破产者；无力偿还者\nadj. 破产的；无力偿还的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "institute",
+    "definition": "n. 学会，协会；学院\nvt. 开始（调查）；制定；创立；提起（诉讼）",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "intercede",
+    "definition": "vi. 调解，调停；求情，说项",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "intercession",
+    "definition": "n. 调解；说情；仲裁",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "intercessor",
+    "definition": "n. 调解人；仲裁者",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "interlope",
+    "definition": "vi. 闯入；干涉；[法] 侵占他人权益",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "intermediary",
+    "definition": "n. 中间人；仲裁者；调解者；媒介物\nadj. 中间的；媒介的；中途的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "intestate",
+    "definition": "n. 无遗嘱的死亡者\nadj. 没有遗嘱的；[法] 未按遗嘱处理的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "intimidate",
+    "definition": "vt. 恐吓，威胁；胁迫",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "inviolable",
+    "definition": "adj. 不可侵犯的；神圣的；不可亵渎的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "invocation",
+    "definition": "n. 祈祷；符咒；【法律】(法院对另案的)文件调取；(法权的)行使",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "irreconcilable",
+    "definition": "adj. 矛盾的；不能和解的；不能协调的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "judicial",
+    "definition": "adj. 公正的，明断的；法庭的；审判上的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "judiciary",
+    "definition": "n. 司法部；法官；司法制度\nadj. 司法的；法官的；法院的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "jurisdiction",
+    "definition": "n. 司法权，审判权，管辖权；权限，权力",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "jurisprudence",
+    "definition": "n. 法律体系；法学及其分支；法律知识；法院审判规程",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "justice",
+    "definition": "n. 司法，法律制裁；正义；法官，审判员",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "justification",
+    "definition": "n. 理由；辩护；认为有理，认为正当；释罪",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "justify",
+    "definition": "vi. 证明合法；整理版面\nvt. 证明…是正当的；替…辩护",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "kidnap",
+    "definition": "vt. 绑架；诱拐；拐骗",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "kinship",
+    "definition": "n. [法] 亲属关系，家属关系；亲密关系",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "larceny",
+    "definition": "n. 盗窃；盗窃罪",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "legacy",
+    "definition": "n. 遗赠，遗产",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "legalese",
+    "definition": "n. 法律术语，法律措辞",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "legislate",
+    "definition": "vt. 用立法规定；通过立法\nvi. 立法；制定法律",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "legislation",
+    "definition": "n. 立法；法律",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "legislative",
+    "definition": "adj. 立法的；有立法权的\nn. 立法权；立法机构",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "legislator",
+    "definition": "n. 立法者",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "legislature",
+    "definition": "n. 立法机关；立法机构",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "liability",
+    "definition": "n. 责任；债务；倾向；可能性；不利因素",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "libelous",
+    "definition": "adj. 诽谤的；损害名誉的；用言语中伤他人的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "lien",
+    "definition": "n. [经] 留置权；抵押品所产生的利息",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "litigation",
+    "definition": "n. 诉讼；起诉",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "malefactor",
+    "definition": "n. 作恶者；罪犯；坏人",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "malfeasance",
+    "definition": "n. 渎职，违法行为；不正当，坏事",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "malign",
+    "definition": "vt. 诽谤，污蔑；中伤，说坏话\nadj. 恶意的，恶性的；有害的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "mandamus",
+    "definition": "n. 命令书；书面训令\nvt. 发训令（过去式mandamused，过去分词mandamused，现在分词mandamusing，第三人称单数mandamuses）",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "mediate",
+    "definition": "vi. 调解；斡旋；居中\nvt. 调停；传达\nadj. 间接的；居间的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "merger",
+    "definition": "n. （企业等的）合并；并购；吸收（如刑法中重罪吸收轻罪）",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "minatory",
+    "definition": "adj. 恐吓的，威胁的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "molest",
+    "definition": "vt. 骚扰；调戏；干扰",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "mortgage",
+    "definition": "vt. 抵押\nn. 抵押\n房屋抵押贷款",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "mulct",
+    "definition": "vt. 抢夺，诈取；处以罚金\nn. 罚金",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "murderous",
+    "definition": "adj. 杀人的，残忍的；凶残的；蓄意谋杀的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "negligence",
+    "definition": "n. 疏忽；忽视；粗心大意",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "nemesis",
+    "definition": "n. 报应；给与惩罚的人；天罚\nn. 主要敌人，强硬对手",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "nugatory",
+    "definition": "adj. 无价值的；琐碎的；无效的；无法律效力的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "nullification",
+    "definition": "n. 无效；废弃；取消；（美）州对联邦法令的拒绝执行或承认",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "oath",
+    "definition": "n. 誓言，誓约；诅咒，咒骂",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "objection",
+    "definition": "n. 异议，反对；缺陷，缺点；妨碍；拒绝的理由",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "offence",
+    "definition": "n. 犯罪；违反；过错；攻击",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "offense",
+    "definition": "n. 犯罪，过错；进攻；触怒；引起反感的事物",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "ordinance",
+    "definition": "n. 条例；法令；圣餐礼",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "oust",
+    "definition": "vt. 驱逐；剥夺；取代",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "outlaw",
+    "definition": "n. 歹徒；罪犯；亡命之徒；被剥夺法律保护者\nvt. 宣布…为不合法；将…放逐；剥夺…的法律保护",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "overreach",
+    "definition": "vt. 走过头；过度伸张；诈骗\nvi. 伸得过远；（马）以后蹄踢前蹄",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "pact",
+    "definition": "n. 协定；公约；条约；契约",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "panel",
+    "definition": "n. 仪表板；嵌板；座谈小组，全体陪审员\nvt. 嵌镶板",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "parasitize",
+    "definition": "vt. 寄生于；寄生感染；侵害（等于parasitise）",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "patent",
+    "definition": "n. 专利权；执照；专利品\nadj. 专利的；新奇的；显然的\nvt. 授予专利；取得…的专利权",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "patrimony",
+    "definition": "n. 遗产；祖传的财物；继承物（特征、性格等）；教会的财产",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "pawn",
+    "definition": "n. 典当；抵押物；兵，卒；人质\nvt. 当掉；以……担保",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "pecuniary",
+    "definition": "adj. 金钱的；应罚款的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "penal",
+    "definition": "adj. 刑事的；刑罚的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "penalize",
+    "definition": "vt. 处罚；处刑；使不利",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "penology",
+    "definition": "n. [法] 监狱管理学；刑罚学",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "peremptory",
+    "definition": "adj. 强制的；绝对的；断然的；专横的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "perjure",
+    "definition": "vt. 作伪证；使发伪誓；使破坏誓言",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "perjury",
+    "definition": "n. 伪证；伪誓；背信弃义",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "perpetrator",
+    "definition": "n. 犯罪者；作恶者；行凶者",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "petition",
+    "definition": "n. 请愿；请愿书；祈求；[法] 诉状\nvt. 请愿；请求；恳求\nvi. 请愿；请求",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "petitioner",
+    "definition": "n. 请愿人；诉愿人；（英）离婚案原告",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "pillage",
+    "definition": "n. 掠夺；掠夺物\nvt. 掠夺；抢劫\nvi. 掠夺；抢劫",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "pirate",
+    "definition": "n. 海盗；盗版；侵犯专利权者\nvt. 掠夺；翻印；剽窃\nvi. 做海盗；从事劫掠",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "plaintiff",
+    "definition": "n. 原告",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "plead",
+    "definition": "vt. 借口；为...辩护；托称\nvi. 恳求；辩护",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "pledge",
+    "definition": "n. 保证，誓言；抵押；抵押品，典当物\nvt. 保证，许诺；用……抵押；举杯祝……健康",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "plunder",
+    "definition": "n. 抢夺；战利品；掠夺品\nvt. 掠夺；抢劫；侵吞\nvi. 掠夺；盗窃",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "poach",
+    "definition": "vt. 水煮；偷猎；窃取；把…踏成泥浆\nvi. 偷猎；侵犯；剽窃",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "primogeniture",
+    "definition": "n. 长子身份；长子继承权",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "principal",
+    "definition": "adj. 主要的；资本的\nn. 首长；校长；资本；当事人",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "prohibition",
+    "definition": "n. 禁止；禁令；禁酒；诉讼中止令",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "proponent",
+    "definition": "n. 支持者；建议者；提出认证遗嘱者",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "proprietary",
+    "definition": "n. 所有权；所有人\nadj. 所有的；专利的；私人拥有的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "prosecute",
+    "definition": "vt. 检举；贯彻；从事；依法进行\nvi. 起诉；告发；作检察官",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "prosecution",
+    "definition": "n. 起诉，检举；进行；经营",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "prosecutor",
+    "definition": "n. 检察官；公诉人；[法] 起诉人；实行者",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "provisory",
+    "definition": "adj. [法] 有附带条件的，有附文的；临时的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "punishment",
+    "definition": "n. 惩罚；严厉对待，虐待",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "punitive",
+    "definition": "adj. 惩罚性的；刑罚的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "pyromania",
+    "definition": "n. 放火狂；纵火癖",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "racketeer",
+    "definition": "n. 骗子；敲诈者\nvt. 对…进行勒索\nvi. 敲诈",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "raid",
+    "definition": "n. 袭击；突袭；搜捕；抢劫\nvt. 袭击，突袭\nvi. 对…进行突然袭击",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "ransom",
+    "definition": "n. 赎金；赎身，赎回\nvt. 赎回，赎；勒索赎金；救赎；得赎金后释放",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "ravish",
+    "definition": "vt. 强夺；强奸；使着迷",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "recompense",
+    "definition": "n. 赔偿；报酬\nvt. 赔偿；酬谢\nvi. 赔偿",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "reconcilable",
+    "definition": "adj. 不矛盾的；可和解的；可调和的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "reconcile",
+    "definition": "vt. 使一致；使和解；调停，调解；使顺从",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "reconciliation",
+    "definition": "n. 和解；调和；和谐；甘愿",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "redress",
+    "definition": "n. 救济；赔偿；矫正\nvt. 救济；赔偿；纠正；重新调整",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "referee",
+    "definition": "n. 裁判员；调解人；介绍人\nvt. 为…当裁判；调停\nvi. 仲裁；担任裁判",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "reimburse",
+    "definition": "vt. 偿还；赔偿",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "rejoinder",
+    "definition": "n. 反驳；回答；（被告的）[法] 第二次答辩",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "remedy",
+    "definition": "n. 补救；治疗；赔偿\nvt. 补救；治疗；纠正",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "rendition",
+    "definition": "n. 译文；演奏；提供；引渡逃奴",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "reparation",
+    "definition": "n. 赔偿；修理；赔款",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "repeal",
+    "definition": "n. 废除；撤销\nvt. 废除；撤销；废止；放弃；否定",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "reprieve",
+    "definition": "n. 暂缓；缓刑\nvt. 缓期执行；暂时解救",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "rescind",
+    "definition": "vi. 解除；废除；撤回",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "rescript",
+    "definition": "n. 法令；布告；抄件",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "respondent",
+    "definition": "n. [法] 被告；应答者\nadj. 回答的；应答的",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "retribution",
+    "definition": "n. 报应；惩罚；报答；报偿",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "reversal",
+    "definition": "n. 逆转；[摄] 反转；[法] 撤销",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "reversion",
+    "definition": "n. 逆转；回复；归还；[遗] 隔代遗传；[法] 继承权",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "revoke",
+    "definition": "n. 有牌不跟\nvt. 撤回，取消；废除\nvi. 有牌不跟",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "sadistic",
+    "definition": "adj. 虐待狂的；残酷成性的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "security",
+    "definition": "n. 安全；保证；证券；抵押品\nadj. 安全的；保安的；保密的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "seizure",
+    "definition": "n. 没收；夺取；捕获；（疾病的）突然发作",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "sequester",
+    "definition": "vt. 使隔绝；使隐退；没收，扣押",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "shyster",
+    "definition": "n. 讼棍；奸诈之徒（尤指政客）；不择手段的律师",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "sitting",
+    "definition": "n. 入席，就坐；开庭；孵卵；坐着的一段时间\nv. 坐；坐落（sit的ing形式）\nadj. 坐着的；孵卵中的；在任期中的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "skulduggery",
+    "definition": "n. 作假；欺诈；诡计",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "slander",
+    "definition": "n. 诽谤；中伤\nvt. 诽谤；造谣中伤",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "slanderous",
+    "definition": "adj. 诽谤的；诽谤性的；中伤的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "smuggle",
+    "definition": "vt. 走私；偷运\nvi. 走私，私运；偷带",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "solicitor",
+    "definition": "n. 律师；法务官；募捐者；掮客",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "statute",
+    "definition": "n. [法] 法规；法令；条例",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "statutory",
+    "definition": "adj. 法定的；法令的；可依法惩处的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "stipulation",
+    "definition": "n. 规定；约定；条款；契约",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "subcontract",
+    "definition": "n. 分包合同；[经] 转包合同\nvt. 转包\nvi. 转包；分包",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "submission",
+    "definition": "n. 投降；提交（物）；服从；（向法官提出的）意见；谦恭",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "suborn",
+    "definition": "vt. 唆使；收买；使作伪证",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "subpoena",
+    "definition": "n. 传票\nvt. 传唤，传审；传讯",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "successor",
+    "definition": "n. 继承者；后续的事物",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "sue",
+    "definition": "vt. 控告；请求\nvi. 控告；提出请求",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "support",
+    "definition": "n. 支持，维持；支援，供养；支持者，支撑物\nvt. 支持，支撑，支援；扶持，帮助；赡养，供养",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "surcharge",
+    "definition": "n. 超载；额外费\nvt. 追加罚款；使…装载过多；使…负担过重",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "surrogate",
+    "definition": "n. 代理；代用品；遗嘱检验法官\nadj. 代理的；替代的\nvt. 代理；指定某人为自己的代理人",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "swear",
+    "definition": "n. 宣誓；诅咒\nvt. 发誓；咒骂\nvi. 发誓，宣誓；诅咒",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "swindle",
+    "definition": "n. 欺诈；骗局\nvt. 诈骗；骗取\nvi. 诈骗",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "tamper",
+    "definition": "n. 填塞者；捣棒\nvi. 篡改；干预；损害；削弱；玩弄；贿赂\nvt. 篡改",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "terrorize",
+    "definition": "vt. 使…恐怖；实施恐怖统治；恐吓",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "testable",
+    "definition": "adj. 可试验的；有资格立遗嘱的；可根据遗嘱处理的；有资格作证人的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "testament",
+    "definition": "n. [法] 遗嘱；圣约；确实的证明",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "testify",
+    "definition": "vi. 作证；证明\nvt. 证明，证实；作证",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "testimony",
+    "definition": "n. [法] 证词，证言；证据",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "theft",
+    "definition": "n. 盗窃；偷；赃物",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "threaten",
+    "definition": "vt. 威胁；恐吓；预示\nvi. 威胁；可能来临",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "torpedo",
+    "definition": "n. 鱼雷；水雷；油井爆破筒；电鳐；职业杀手\nvt. 破坏；用鱼雷袭击",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "trademark",
+    "definition": "n. 商标\n标志",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "traduce",
+    "definition": "vt. 中伤；诽谤；背叛",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "transgress",
+    "definition": "vt. 违反；侵犯；犯罪\nvi. 违反；违法；越界",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "transgression",
+    "definition": "n. [地质] 海侵；犯罪；违反；逸出",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "treason",
+    "definition": "n. [法] 叛国罪；不忠",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "trespass",
+    "definition": "n. 罪过；非法侵入；过失；擅自进入\nvi. 侵入；犯罪；打扰；冒犯",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "tribunal",
+    "definition": "n. 法庭；裁决；法官席",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "tutelage",
+    "definition": "n. 监护；指导",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "umpire",
+    "definition": "n. 裁判员，仲裁人\nvt. 仲裁，裁判\nvi. 当裁判，任裁判",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "unimpeachable",
+    "definition": "adj. 无可指责的；无可怀疑的；无懈可击的；无过失的，无罪的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "venal",
+    "definition": "adj. 贪污的；用金钱买得的；贿赂的；贪赃枉法的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "venue",
+    "definition": "n. 审判地；犯罪地点；发生地点；集合地点",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "verdict",
+    "definition": "n. 结论；裁定",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "vilify",
+    "definition": "vt. 诽谤；中伤；轻视；贬低",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "vindication",
+    "definition": "n. 辩护；证明无罪",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "vindictive",
+    "definition": "adj. 怀恨的；有报仇心的；惩罚的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "violate",
+    "definition": "vt. 违反；侵犯，妨碍；亵渎",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "vouch",
+    "definition": "vi. 保证；证明；确定\nvt. 担保；证明；传出庭作证",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "warrant",
+    "definition": "n. 根据；证明；正当理由；委任状\nvt. 保证；担保；批准；辩解",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "warrantable",
+    "definition": "a. 可保证的, 可担保的, 可证明为正当的\n[法] 可保证的, 可承认的, 正当的",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "warranty",
+    "definition": "n. 保证；担保；授权；（正当）理由",
+    "qualifies_via": "keyword"
+  },
+  {
+    "word": "will",
+    "definition": "n. 意志；决心；情感；遗嘱；意图；心愿\nvt. 决心要；遗赠；用意志力使\nvi. 愿意；下决心\naux. 将；愿意；必须",
+    "qualifies_via": "glossary"
+  },
+  {
+    "word": "writ",
+    "definition": "n. [法] 令状；文书；法院命令",
+    "qualifies_via": "glossary"
+  }
+]

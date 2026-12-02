@@ -1,0 +1,514 @@
+{
+  "user_questions": [
+    {
+      "id": "IDIOM-001",
+      "category": "idioms",
+      "question": "After the mistrial, the defense team found a silver lining: the extra time let them track down a key witness. The idiom \"silver lining\" is closest in meaning to:",
+      "options": [
+        "a hopeful aspect in an otherwise bad situation",
+        "a hidden weakness in the case",
+        "a secret agreement with the judge",
+        "a costly mistake by the prosecution"
+      ],
+      "answer": 0,
+      "explanation": "A silver lining is the one hopeful or positive aspect of a bad situation. The Chinese gloss in the source file is 失望或不幸中的一线希望.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-002",
+      "category": "idioms",
+      "question": "With the defendant's freedom at stake, the jury deliberated for three days before reaching a verdict. The idiom \"at stake\" is closest in meaning to:",
+      "options": [
+        "already decided",
+        "at risk of being lost",
+        "of no importance",
+        "protected by the court"
+      ],
+      "answer": 1,
+      "explanation": "To have something at stake means it is at risk, in danger of being lost. The source gloss is 利害攠关.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-003",
+      "category": "idioms",
+      "question": "The defense argued that the missing car key was a red herring, meant to distract the jury from the real evidence. The idiom \"red herring\" is closest in meaning to:",
+      "options": [
+        "a piece of evidence that proves guilt",
+        "a witness who refuses to testify",
+        "something that distracts attention from the real issue",
+        "a clue that solves the case"
+      ],
+      "answer": 2,
+      "explanation": "A red herring is a distracting detail that draws attention away from the real issue. The source gloss is 转移注意力的事.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-004",
+      "category": "idioms",
+      "question": "The recovered emails shed light on what really happened the night of the fire. The idiom \"shed light on\" is closest in meaning to:",
+      "options": [
+        "to keep something secret from the court",
+        "to destroy the evidence about something",
+        "to delay a decision on something",
+        "to explain or make something clear"
+      ],
+      "answer": 3,
+      "explanation": "To shed light on something means to explain it or make it clear. The source gloss is 阐明；解释.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-005",
+      "category": "idioms",
+      "question": "The report glossed over the inconsistencies in the witness's account. The idiom \"gloss over\" is closest in meaning to:",
+      "options": [
+        "to ignore or play down a problem",
+        "to examine something in careful detail",
+        "to highlight something as the main point",
+        "to repeat something word for word"
+      ],
+      "answer": 0,
+      "explanation": "To gloss over a problem means to ignore it or play it down, as if it did not matter. The source gloss is 掩饰.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-006",
+      "category": "idioms",
+      "question": "The Supreme Court ruling paved the way for similar lawsuits across the country. The idiom \"pave the way for\" is closest in meaning to:",
+      "options": [
+        "to block or prevent something from happening",
+        "to make it possible or easier for something to happen",
+        "to end a practice once and for all",
+        "to delay something indefinitely"
+      ],
+      "answer": 1,
+      "explanation": "To pave the way for something means to create the conditions that make it possible or easier. The source gloss is 为…铺平道路.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-007",
+      "category": "idioms",
+      "question": "He took his freedom for granted until the day he was arrested. The idiom \"take for granted\" is closest in meaning to:",
+      "options": [
+        "to be grateful for something every day",
+        "to earn something through hard work",
+        "to fail to appreciate something because you assume it will always be there",
+        "to give something away freely"
+      ],
+      "answer": 2,
+      "explanation": "To take something for granted here means to fail to value it because you assume it will always be there. The source gloss is 想当然.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-008",
+      "category": "idioms",
+      "question": "Settling now costs more today, but in the long run it will save the company millions. The idiom \"in the long run\" is closest in meaning to:",
+      "options": [
+        "in a very short time",
+        "at the very beginning",
+        "only for a few days",
+        "over a long period of time"
+      ],
+      "answer": 3,
+      "explanation": "In the long run means over a long period of time, in the end. The source gloss is 归根到底.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-009",
+      "category": "idioms",
+      "question": "The witness could barely read the document, let alone translate it under oath. The idiom \"let alone\" is closest in meaning to:",
+      "options": [
+        "much less; not to mention",
+        "and also; in addition",
+        "except for; apart from",
+        "for example; such as"
+      ],
+      "answer": 0,
+      "explanation": "Let alone introduces something even less likely or possible than what was just mentioned. The source gloss is 更不用说.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-010",
+      "category": "idioms",
+      "question": "Old habits die hard, and the judge still took all her notes by hand. The idiom \"die hard\" is closest in meaning to:",
+      "options": [
+        "to disappear quickly and easily",
+        "to be very difficult to change or get rid of",
+        "to be easy to learn",
+        "to cause serious harm"
+      ],
+      "answer": 1,
+      "explanation": "If a habit dies hard, it is very hard to change or give up. The source gloss is 难绝灭.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-011",
+      "category": "idioms",
+      "question": "The injunction kept the status quo while the court decided the case. The idiom \"status quo\" is closest in meaning to:",
+      "options": [
+        "a sudden change in the law",
+        "the final verdict of the court",
+        "the existing state of affairs",
+        "a new rule imposed by the judge"
+      ],
+      "answer": 2,
+      "explanation": "The status quo is the existing state of affairs, the way things are now. The source gloss is 现状.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-012",
+      "category": "idioms",
+      "question": "The judge warned the jurors not to take sides before hearing all the evidence. The idiom \"take sides\" is closest in meaning to:",
+      "options": [
+        "to remain completely neutral",
+        "to refuse to listen to anyone",
+        "to change your mind repeatedly",
+        "to support one party in a dispute"
+      ],
+      "answer": 3,
+      "explanation": "To take sides means to support one party against another in a dispute. The source gloss is 拥护（某方面）.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-013",
+      "category": "idioms",
+      "question": "The appeals court set aside the verdict because the evidence had been obtained illegally. The idiom \"set aside\" is closest in meaning to:",
+      "options": [
+        "to annul or overturn a legal decision",
+        "to write a verdict down for the record",
+        "to put money aside to pay a fine",
+        "to accept a verdict without question"
+      ],
+      "answer": 0,
+      "explanation": "In law, to set aside a verdict or ruling means to annul or overturn it. The source gloss includes 驳回.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-014",
+      "category": "idioms",
+      "question": "The court took cognizance of the new evidence before issuing its ruling. The idiom \"take cognizance of\" is closest in meaning to:",
+      "options": [
+        "to ignore something completely",
+        "to take formal notice of something",
+        "to keep something secret",
+        "to reject something without reading it"
+      ],
+      "answer": 1,
+      "explanation": "To take cognizance of something, especially in law, means to take formal notice of it. The source gloss is 认识；受理审判.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-015",
+      "category": "idioms",
+      "question": "The cross-examination called the witness's credibility into question. The idiom \"call into question\" is closest in meaning to:",
+      "options": [
+        "to praise something highly",
+        "to confirm something beyond doubt",
+        "to cast doubt on something",
+        "to ask a routine question about something"
+      ],
+      "answer": 2,
+      "explanation": "To call something into question means to cast doubt on it. The source gloss is 质疑.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-016",
+      "category": "idioms",
+      "question": "The jury was told not to take the defendant's apology at face value. The idiom \"take at face value\" is closest in meaning to:",
+      "options": [
+        "to reject something outright",
+        "to examine something very carefully",
+        "to doubt something for no reason",
+        "to accept something as it appears, without deeper examination"
+      ],
+      "answer": 3,
+      "explanation": "To take something at face value means to accept it as it appears, without looking deeper. The source gloss is 根据外表判断.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-017",
+      "category": "idioms",
+      "question": "The investigation brought to light a second set of financial records. The idiom \"bring to light\" is closest in meaning to:",
+      "options": [
+        "to reveal or expose something hidden",
+        "to hide something from the public",
+        "to destroy something completely",
+        "to delay something for years"
+      ],
+      "answer": 0,
+      "explanation": "To bring something to light means to reveal or expose it. The source gloss is 揭露.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-018",
+      "category": "idioms",
+      "question": "My grandmother has a green thumb; her garden is full of roses every summer. The idiom \"green thumb\" is closest in meaning to:",
+      "options": [
+        "a habit of painting walls green",
+        "a natural talent for growing plants",
+        "a love of eating vegetables",
+        "a fear of working outdoors"
+      ],
+      "answer": 1,
+      "explanation": "To have a green thumb means to have a natural talent for growing plants. The source gloss is 园艺技能.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-019",
+      "category": "idioms",
+      "question": "The 2019 ruling is a case in point: the court threw out evidence obtained without a warrant. The idiom \"a case in point\" is closest in meaning to:",
+      "options": [
+        "a case that has not yet been decided",
+        "a legal case with no evidence",
+        "an example that illustrates the point being made",
+        "an argument that proves nothing"
+      ],
+      "answer": 2,
+      "explanation": "A case in point is an example that illustrates the point being made. The source gloss is 范例.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-020",
+      "category": "idioms",
+      "question": "She sailed through the bar exam on her first attempt. The idiom \"sail through\" is closest in meaning to:",
+      "options": [
+        "to fail something badly",
+        "to struggle through something slowly",
+        "to avoid doing something entirely",
+        "to pass or complete something easily"
+      ],
+      "answer": 3,
+      "explanation": "To sail through something means to pass or complete it easily and smoothly. The source gloss is 顺利通过.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-021",
+      "category": "idioms",
+      "question": "The firm grew quickly, but at the expense of its employees' health. The idiom \"at the expense of\" is closest in meaning to:",
+      "options": [
+        "to the detriment of; at the cost of something else",
+        "with the full support of",
+        "at no cost to anyone",
+        "for the benefit of"
+      ],
+      "answer": 0,
+      "explanation": "At the expense of something means to its detriment, with that thing sacrificed. The source gloss is 以…为代价.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-022",
+      "category": "idioms",
+      "question": "Public interest in the trial waxed and waned over the months. The idiom \"wax and wane\" is closest in meaning to:",
+      "options": [
+        "to stay exactly the same",
+        "to grow and then decline; to rise and fall",
+        "to disappear all at once",
+        "to grow steadily without stopping"
+      ],
+      "answer": 1,
+      "explanation": "To wax and wane means to grow and then decline, to rise and fall in turn. The source gloss is 盛衰.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-023",
+      "category": "idioms",
+      "question": "The negotiations were fraught with tension from the very start. The idiom \"be fraught with\" is closest in meaning to:",
+      "options": [
+        "free of any problems",
+        "carried out in complete silence",
+        "filled with something unpleasant or worrying",
+        "finished in a few minutes"
+      ],
+      "answer": 2,
+      "explanation": "To be fraught with something means to be filled with it, usually something unpleasant. The source gloss is 充满.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-024",
+      "category": "idioms",
+      "question": "The judge took the defendant's age into account when deciding the sentence. The idiom \"take into account\" is closest in meaning to:",
+      "options": [
+        "to ignore something completely",
+        "to forget something important",
+        "to keep something secret from others",
+        "to consider something when making a decision"
+      ],
+      "answer": 3,
+      "explanation": "To take something into account means to consider it when making a decision. The source gloss is 考虑.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-025",
+      "category": "idioms",
+      "question": "Without a lawyer, the defendant was at the mercy of a legal system he did not understand. The idiom \"at the mercy of\" is closest in meaning to:",
+      "options": [
+        "completely under the power or control of someone or something",
+        "protected from harm by someone",
+        "in open conflict with someone",
+        "far away from someone's reach"
+      ],
+      "answer": 0,
+      "explanation": "To be at the mercy of someone or something means to be completely under their power, with no way to protect yourself. The source gloss is 完全受…支配.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-026",
+      "category": "idioms",
+      "question": "The evidence fell short of proving guilt beyond a reasonable doubt. The idiom \"fall short of\" is closest in meaning to:",
+      "options": [
+        "to go far beyond what is needed",
+        "to fail to reach a required standard",
+        "to meet a standard exactly",
+        "to exceed all expectations"
+      ],
+      "answer": 1,
+      "explanation": "To fall short of a standard means to fail to reach it. The source gloss is 达不到.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-027",
+      "category": "idioms",
+      "question": "In light of the new evidence, the judge agreed to reopen the case. The idiom \"in light of\" is closest in meaning to:",
+      "options": [
+        "ignoring completely",
+        "in spite of the facts",
+        "considering; because of",
+        "without any reason"
+      ],
+      "answer": 2,
+      "explanation": "In light of something means considering it, because of it. The source gloss is 鉴于.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-028",
+      "category": "idioms",
+      "question": "His testimony was at odds with the security camera footage. The idiom \"at odds with\" is closest in meaning to:",
+      "options": [
+        "in complete agreement with",
+        "unrelated to",
+        "identical in every detail",
+        "in conflict or disagreement with"
+      ],
+      "answer": 3,
+      "explanation": "To be at odds with something means to be in conflict or disagreement with it. The source gloss is 相抗争于.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-029",
+      "category": "idioms",
+      "question": "The jury had to put up with hours of slow, tedious testimony. The idiom \"put up with\" is closest in meaning to:",
+      "options": [
+        "to tolerate or endure something unpleasant",
+        "to enjoy something thoroughly",
+        "to stop something at once",
+        "to complain loudly about something"
+      ],
+      "answer": 0,
+      "explanation": "To put up with something means to tolerate or endure it, even though it is unpleasant. The source gloss is 忍住.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-030",
+      "category": "idioms",
+      "question": "Overnight, the defense came up with a new argument that changed the whole case. The idiom \"come up with\" is closest in meaning to:",
+      "options": [
+        "to forget an idea completely",
+        "to think of or produce an idea or plan",
+        "to reject an idea without thinking",
+        "to steal an idea from someone else"
+      ],
+      "answer": 1,
+      "explanation": "To come up with an idea means to think of it or produce it. The source gloss is 想出（一个主意或计划）.",
+      "source": "GRE-03b1ca64.xlsx",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-031",
+      "category": "idioms",
+      "question": "We have only ten minutes left, so let me cut to the chase: the plea deal is off the table. The idiom \"cut to the chase\" is closest in meaning to:",
+      "options": [
+        "to chase someone out of the room",
+        "to tell a long story from the start",
+        "to get directly to the main point",
+        "to avoid the subject entirely"
+      ],
+      "answer": 2,
+      "explanation": "To cut to the chase means to get directly to the main point, without wasting time on preliminaries. Verified against standard dictionary definitions.",
+      "source": "common American idiom — verified against standard dictionary definition",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-032",
+      "category": "idioms",
+      "question": "After two warnings from the judge, the lawyer knew he was on thin ice. The idiom \"on thin ice\" is closest in meaning to:",
+      "options": [
+        "in a safe and comfortable position",
+        "on a winter holiday",
+        "in complete control of the situation",
+        "in a risky or precarious situation"
+      ],
+      "answer": 3,
+      "explanation": "To be on thin ice means to be in a risky or precarious situation, where one more mistake could bring trouble. Verified against standard dictionary definitions.",
+      "source": "common American idiom — verified against standard dictionary definition",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-033",
+      "category": "idioms",
+      "question": "The two forged signatures were only the tip of the iceberg; the fraud ran far deeper. The idiom \"the tip of the iceberg\" is closest in meaning to:",
+      "options": [
+        "a small visible part of a much larger problem",
+        "the largest and most obvious part of a problem",
+        "the final stage of a project",
+        "a problem that has already been solved"
+      ],
+      "answer": 0,
+      "explanation": "The tip of the iceberg is the small visible part of a much larger problem. Verified against standard dictionary definitions.",
+      "source": "common American idiom — verified against standard dictionary definition",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "IDIOM-034",
+      "category": "idioms",
+      "question": "Out of the blue, the key witness walked into the courtroom and asked to testify. The idiom \"out of the blue\" is closest in meaning to:",
+      "options": [
+        "after months of careful planning",
+        "suddenly and unexpectedly",
+        "exactly as everyone predicted",
+        "in a state of deep sadness"
+      ],
+      "answer": 1,
+      "explanation": "Out of the blue means suddenly and unexpectedly, with no warning. Verified against standard dictionary definitions.",
+      "source": "common American idiom — verified against standard dictionary definition",
+      "created_at": "2026-12-01T00:00:00+00:00"
+    }
+  ]
+}

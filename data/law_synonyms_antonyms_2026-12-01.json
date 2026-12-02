@@ -1,0 +1,2614 @@
+{
+ "user_questions": [
+  {
+   "id": "LAW-SYN-001",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: abandon",
+   "options": [
+    "thread",
+    "loam",
+    "desert",
+    "clay"
+   ],
+   "answer": 2,
+   "explanation": "desert：沙漠；荒原；应得的赏罚；遗弃；放弃；逃跑；沙漠的；荒凉的；不毛的；遗弃；开小差；逃掉，与 abandon（放任；狂热；遗弃；放弃）同义。其余选项 thread（线；螺纹；思路；衣服；线状物；玻璃纤维；路线；穿过；穿线于；使交织；通过；穿透过）、clay（[土壤] 粘土；泥土；肉体；似黏土的东西；用黏土处理）、loam（壤土；肥土（含有黏土、沙和有机物质的土地）；亚黏土；用壤土填）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-002",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: abduct",
+   "options": [
+    "tinged",
+    "propitiate",
+    "quarter",
+    "kidnap"
+   ],
+   "answer": 3,
+   "explanation": "kidnap：绑架；诱拐；拐骗，与 abduct（绑架；诱拐；使外展）同义。其余选项 tinged（着淡色于…（tinge的过去分词）；淡色的）、propitiate（抚慰，安抚；与…和解）、quarter（四分之一；四分之一；地区；季度；一刻钟；两角五分；节；将…四等分；供某人住宿；住宿；驻扎）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-003",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: abrogate",
+   "options": [
+    "repeal",
+    "ooze",
+    "incise",
+    "extend"
+   ],
+   "answer": 0,
+   "explanation": "repeal：废除；撤销；废除；撤销；废止；放弃；否定，与 abrogate（废除；取消）同义。其余选项 extend（延伸；扩大；推广；伸出；给予；使竭尽全力；对…估价；延伸；扩大；伸展；使疏开）、ooze（渗出；泄漏；[地质] 软泥）、incise（切；切割；雕刻）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-004",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: absolve",
+   "options": [
+    "assoil",
+    "secede",
+    "peep",
+    "con"
+   ],
+   "answer": 0,
+   "explanation": "assoil：赦免，释放，补偿，与 absolve（免除；赦免；宣告…无罪）同义。其余选项 peep（偷看；隐约看见，瞥见；窥视；慢慢露出，出现；吱吱叫；使出现）、con（反对票；反对论；精读；默记；反面地；欺诈的；以…）、secede（从…中脱离；割让；脱离；退出）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-005",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: abuse",
+   "options": [
+    "encipher",
+    "siege",
+    "sphere",
+    "misuse"
+   ],
+   "answer": 3,
+   "explanation": "misuse：滥用；误用；虐待，与 abuse（滥用；虐待；辱骂；弊端；恶习，陋习；滥用；虐待；辱骂）同义。其余选项 encipher（译成密码）、sphere（范围；球体；球体的；包围；放入球内；使…成球形）、siege（围攻；包围；围城；不断袭击；长期努力；围攻；包围）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-006",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: accessory",
+   "options": [
+    "serenity",
+    "musket",
+    "zoophilia",
+    "accomplice"
+   ],
+   "answer": 3,
+   "explanation": "accomplice：同谋者，[法] 共犯，与 accessory（配件；附件；[法] 从犯；副的；同谋的；附属的）同义。其余选项 musket（步枪；滑膛枪，毛瑟枪）、zoophilia（嗜兽癖，动物爱好）、serenity（平静，宁静；晴朗，风和日丽）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-007",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: accuse",
+   "options": [
+    "croon",
+    "goggle",
+    "indict",
+    "grasp"
+   ],
+   "answer": 2,
+   "explanation": "indict：控告，起诉；[法] 揭发，与 accuse（控告，指控；谴责；归咎于；指责；控告）同义。其余选项 croon（低吟，低吟声；轻哼，轻哼声；柔情地唱；对…低声唱；低声歌唱；满怀柔情地唱流行歌曲）、goggle（护目镜，风镜；眼睛睁视；瞪眼的，睁眼的；使瞪眼；使眼珠转动；眼珠转动；瞪眼看）、grasp（抓住；理解；控制；抓；抓住；领会）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-008",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: acquit",
+   "options": [
+    "vindicate",
+    "bypass",
+    "censor",
+    "vaunted"
+   ],
+   "answer": 0,
+   "explanation": "vindicate：维护；证明…无辜；证明…正确，与 acquit（无罪释放；表现；脱卸义务和责任；清偿）同义。其余选项 censor（检查员；[心理] 潜意识压抑力；信件检查员；审查，检查；检查和删节）、vaunted（自夸的；大肆吹嘘的；夸耀；吹牛（vaunt的过去分词））、bypass（旁路；[公路] 支路；绕开；忽视；设旁路；迂回）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-009",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: adjourn",
+   "options": [
+    "negative",
+    "levitate",
+    "boo",
+    "postpone"
+   ],
+   "answer": 3,
+   "explanation": "postpone：使…延期；把…放在次要地位；把…放在后面；延缓，延迟；延缓发作，与 adjourn（推迟；使…中止；使…延期；休会；延期；换地方）同义。其余选项 boo（嘘声；嘘；向…喝倒采；（表示不满、轻蔑等）嘘；发出嘘声）、negative（[数] 负的；消极的；否定的；阴性的；否定；负数；[摄] 底片；否定；拒绝）、levitate（使轻轻浮起；使飘浮空中；轻轻浮起；飘浮空中）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-010",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: alimony",
+   "options": [
+    "maintenance",
+    "peril",
+    "brace",
+    "axle"
+   ],
+   "answer": 0,
+   "explanation": "maintenance：维护，维修；保持；生活费用，与 alimony（[法] 赡养费；生活费）同义。其余选项 brace（支柱；[语] 大括号；曲柄；支撑；振作起来；激励；撑牢；曲柄的；支持；打起精神）、peril（危险；冒险；危及；置…于险境）、axle（车轴；[车辆] 轮轴）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-011",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: allege",
+   "options": [
+    "assert",
+    "tinker",
+    "revenge",
+    "pollinate"
+   ],
+   "answer": 0,
+   "explanation": "assert：维护，坚持；断言；主张；声称，与 allege（宣称，断言；提出…作为理由）同义。其余选项 pollinate（对...授粉）、revenge（报复；复仇；报复；替…报仇；洗雪；报仇；雪耻）、tinker（补锅匠；修补匠；焊锅；（美）小鲭鱼；做焊锅匠；焊补；笨手笨脚地做事；修补；粗修）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-012",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: alleged",
+   "options": [
+    "snug",
+    "fractional",
+    "dispensable",
+    "purported"
+   ],
+   "answer": 3,
+   "explanation": "purported：传说的；声称（purport的过去分词）；意图，与 alleged（宣称（allege的过去式和过去分词）；断言；所谓的；声称的；被断言的）同义。其余选项 fractional（部分的；[数] 分数的，小数的）、dispensable（可有可无的；非必要的）、snug（舒适的；温暖的；紧身的；隐藏的；使变得温暖舒适；隐藏；偎依；舒适地蜷伏；舒适温暖的地方；雅室）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-013",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: annul",
+   "options": [
+    "badger",
+    "torment",
+    "clinch",
+    "void"
+   ],
+   "answer": 3,
+   "explanation": "void：空虚；空间；空隙；空的；无效的；无人的；使无效；排放，与 annul（取消；废除；宣告无效）同义。其余选项 torment（痛苦，苦恼；痛苦的根源；折磨，使痛苦；纠缠，作弄）、clinch（拥吻；钉牢；扭住；敲弯；最终确定或解决）、badger（獾；獾皮；（大写）獾州人（美国威斯康星州人的别称）；<动><澳>毛鼻袋熊；纠缠不休；吵着要；烦扰）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-014",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: appropriation",
+   "options": [
+    "embezzlement",
+    "grotto",
+    "yeoman",
+    "hook"
+   ],
+   "answer": 0,
+   "explanation": "embezzlement：侵占；挪用；盗用，与 appropriation（拨款；挪用）同义。其余选项 grotto（岩穴，洞穴；人工洞室）、hook（挂钩，吊钩；钩住；引上钩；钩住；弯成钩状）、yeoman（自耕农；自由民；仆人）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-015",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: arbitrate",
+   "options": [
+    "quibble",
+    "blind",
+    "attribute",
+    "umpire"
+   ],
+   "answer": 3,
+   "explanation": "umpire：裁判员，仲裁人；仲裁，裁判；当裁判，任裁判，与 arbitrate（仲裁；公断）同义。其余选项 blind（掩饰，借口；百叶窗；盲目的；瞎的；使失明；使失去理智；盲目地；看不见地）、attribute（属性；特质；归属；把…归于）、quibble（谬论；双关语；遁辞；诡辩；挑剔；说模棱两可的话；对…诡辩）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-016",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: aspersion",
+   "options": [
+    "run-down",
+    "calumny",
+    "limousine",
+    "backslide"
+   ],
+   "answer": 1,
+   "explanation": "calumny：诽谤；中伤；诬蔑，与 aspersion（中伤，诽谤；洒水）同义。其余选项 limousine（豪华轿车；大型豪华轿车）、backslide（倒退；堕落（过去式backslid，过去分词backslid，现在分词backsliding，第三人称单数backslides，名词backslider）；退步；背离宗教）、run-down（刺杀出局；总结；破败的；衰弱的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-017",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: attest",
+   "options": [
+    "distill",
+    "buttress",
+    "meet",
+    "testify"
+   ],
+   "answer": 3,
+   "explanation": "testify：作证；证明；证明，证实；作证，与 attest（证明；证实；为…作证；证明；作证）同义。其余选项 buttress（扶壁；拱壁；支撑物；支持；以扶壁支撑）、meet（满足；遇见；对付；相遇；接触；集会；合适的；适宜的）、distill（提取；蒸馏；使滴下；蒸馏；滴下；作为精华产生（等于distil））均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-018",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: banish",
+   "options": [
+    "defy",
+    "exile",
+    "grumble",
+    "confused"
+   ],
+   "answer": 1,
+   "explanation": "exile：流放，充军；放逐，被放逐者；流犯；放逐，流放；使背井离乡，与 banish（放逐；驱逐）同义。其余选项 defy（挑战；对抗；藐视；公然反抗；挑衅；使落空）、grumble（怨言；抱怨地表示；嘟囔地说；抱怨；嘟囔；喃喃地说出）、confused（困惑（confuse的过去式）；困惑的；混乱的；糊涂的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-019",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: bankrupt",
+   "options": [
+    "insolvent",
+    "irrepressible",
+    "fungal",
+    "regressive"
+   ],
+   "answer": 0,
+   "explanation": "insolvent：破产者；无力偿还者；破产的；无力偿还的，与 bankrupt（[经] 破产者；破产的；使破产）同义。其余选项 fungal（真菌的（等于fungous））、regressive（回归的；后退的；退化的）、irrepressible（抑制不住的；压服不了的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-020",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: bankruptcy",
+   "options": [
+    "broach",
+    "conviviality",
+    "insolvency",
+    "recourse"
+   ],
+   "answer": 2,
+   "explanation": "insolvency：破产，无力偿还；倒闭，与 bankruptcy（破产）同义。其余选项 broach（钻头；凿子；胸针（等于brooch）；提出；钻孔；开始讨论；给…开口；突然横转）、recourse（求援，求助；[经] 追索权；依赖；救生索）、conviviality（欢乐；高兴；宴乐；宴饮交际）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-021",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: barrister",
+   "options": [
+    "denial",
+    "fiefdom",
+    "advocate",
+    "cession"
+   ],
+   "answer": 2,
+   "explanation": "advocate：提倡者；支持者；律师；提倡，主张，拥护，与 barrister（律师；（加拿大）出庭律师（等于arrister-at-law）；（英）（有资格出席高等法庭并辩护的）专门律师）同义。其余选项 cession（（权利的）转让，出让；（领土的）割让）、fiefdom（封地，采邑（等于fief））、denial（否认；拒绝；节制；背弃）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-022",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: bequeath",
+   "options": [
+    "demise",
+    "sparkling",
+    "trawl",
+    "sunk"
+   ],
+   "answer": 0,
+   "explanation": "demise：死亡，终止；转让；传位；遗赠；禅让，与 bequeath（遗赠；把…遗赠给；把…传下去）同义。其余选项 trawl（拖网；排钩；用拖网捕鱼）、sparkling（闪闪发光的，闪烁的；起泡沫的；闪耀；发出火花；起泡沫（sparkle的ing形式））、sunk（凹陷的；下沉（sink的过去分词和过去式））均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-023",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: bequest",
+   "options": [
+    "universal",
+    "outlet",
+    "slaver",
+    "legacy"
+   ],
+   "answer": 3,
+   "explanation": "legacy：遗赠，遗产，与 bequest（遗产；遗赠）同义。其余选项 slaver（口水；奴隶贩卖船；奴隶商人；谄媚；诱骗女子为娼者；淌口水弄湿；淌口水弄脏；淌口水）、universal（一般概念；普通性；普遍的；通用的；宇宙的；全世界的；全体的）、outlet（出口，排放孔；[电] 电源插座；销路；发泄的方法；批发商店）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-024",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: besmirch",
+   "options": [
+    "malign",
+    "clam",
+    "humdrum",
+    "champion"
+   ],
+   "answer": 0,
+   "explanation": "malign：诽谤，污蔑；中伤，说坏话；恶意的，恶性的；有害的，与 besmirch（弄污；损害；诽谤）同义。其余选项 clam（蛤；沉默寡言的人；钳子；捞蛤；保持沉默，闭嘴不言）、humdrum（单调；乏味；单调的；无聊的；单调乏味地进行）、champion（冠军；拥护者；战士；优胜的；第一流的；支持；拥护）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-025",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: bilk",
+   "options": [
+    "conciliate",
+    "swindle",
+    "deposit",
+    "toady"
+   ],
+   "answer": 1,
+   "explanation": "swindle：欺诈；骗局；诈骗；骗取；诈骗，与 bilk（诈骗；骗子；赖帐；欺骗，诈骗；使受挫折；赖帐）同义。其余选项 deposit（存款；押金；订金；保证金；沉淀物；使沉积；存放；沉淀）、toady（谄媚者；谄媚）、conciliate（安抚，安慰；调和；驯服；怀柔；赢得）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-026",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: blackmail",
+   "options": [
+    "nurture",
+    "catalog",
+    "extort",
+    "pastiche"
+   ],
+   "answer": 2,
+   "explanation": "extort：敲诈；侵占；强求；牵强地引出，与 blackmail（勒索，敲诈；勒索所得之款；勒索，敲诈）同义。其余选项 nurture（养育；鼓励；培植；养育；教养；营养物）、catalog（[图情][计] 目录；登记；登记；为…编目录；编目录；按确定价格收入目录（等于catalogue））、pastiche（混成曲；模仿画；东拼西凑；混杂）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-027",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: brand",
+   "options": [
+    "frailty",
+    "trademark",
+    "bruit",
+    "parturition"
+   ],
+   "answer": 1,
+   "explanation": "trademark：商标；标志，与 brand（商标，牌子；烙印；铭刻于，铭记；打烙印于；印…商标于）同义。其余选项 frailty（虚弱；弱点；意志薄弱）、bruit（谣传；散播）、parturition（分娩，生产）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-028",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: breach",
+   "options": [
+    "witch",
+    "violate",
+    "displace",
+    "unskilled"
+   ],
+   "answer": 1,
+   "explanation": "violate：违反；侵犯，妨碍；亵渎，与 breach（违背，违反；缺口；违反，破坏；打破）同义。其余选项 witch（巫婆，女巫；迷惑；施巫术）、displace（取代；置换；转移；把…免职；排水）、unskilled（不熟练的；拙劣的；无需技能的；不熟练；无技能（unskill的过去式和过去分词形式））均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-029",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: calumniate",
+   "options": [
+    "generate",
+    "vilify",
+    "state",
+    "contort"
+   ],
+   "answer": 1,
+   "explanation": "vilify：诽谤；中伤；轻视；贬低，与 calumniate（诽谤；中伤；诬蔑）同义。其余选项 generate（使形成；发生；生殖；产生物理反应）、state（国家；州；情形；国家的；州的；正式的；规定；声明；陈述）、contort（扭曲；曲解；扭曲）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-030",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: calumny",
+   "options": [
+    "fallacy",
+    "slander",
+    "redouble",
+    "vassal"
+   ],
+   "answer": 1,
+   "explanation": "slander：诽谤；中伤；诽谤；造谣中伤，与 calumny（诽谤；中伤；诬蔑）同义。其余选项 vassal（诸侯；封臣；臣属的）、redouble（再加倍；再加倍；把…再折叠；循著…折回；加倍；回响；急速折回）、fallacy（谬论，谬误）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-031",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: castigation",
+   "options": [
+    "punishment",
+    "boo",
+    "pantechnicon",
+    "squelch"
+   ],
+   "answer": 0,
+   "explanation": "punishment：惩罚；严厉对待，虐待，与 castigation（惩罚；苛评；修订）同义。其余选项 pantechnicon（家具搬运车；家具仓库）、squelch（噪声控制；嘎吱声；压倒对方的反驳；压碎的一堆；嘎吱作响；消除；镇压；压碎；使…咯吱咯吱的响）、boo（嘘声；嘘；向…喝倒采；（表示不满、轻蔑等）嘘；发出嘘声）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-032",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: chasten",
+   "options": [
+    "chastise",
+    "ravage",
+    "polished",
+    "dwarf"
+   ],
+   "answer": 0,
+   "explanation": "chastise：惩罚；严惩；责骂，与 chasten（惩罚；磨炼；抑制）同义。其余选项 ravage（蹂躏，破坏；毁坏；破坏；掠夺；毁坏；掠夺）、polished（擦亮（polish的过去式和过去分词）；擦亮的；优美的；圆滑的）、dwarf（侏儒，矮子；矮小的；变矮小；使矮小）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-033",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: chastisement",
+   "options": [
+    "bibliophile",
+    "incantation",
+    "retribution",
+    "smooth"
+   ],
+   "answer": 2,
+   "explanation": "retribution：报应；惩罚；报答；报偿，与 chastisement（惩罚）同义。其余选项 incantation（咒语）、bibliophile（藏书家；爱书的人）、smooth（平滑部分；一块平地；顺利的；光滑的；平稳的；使光滑；消除（障碍等）；使优雅；缓和；光滑地；平稳地；流畅地；变平静；变平滑）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-034",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: claim",
+   "options": [
+    "conserve",
+    "pall",
+    "corrode",
+    "demand"
+   ],
+   "answer": 3,
+   "explanation": "demand：[经] 需求；要求；需要；要求；需要；查询；需要；请求；查问，与 claim（要求；声称；索赔；断言；值得；要求；声称；需要；认领；提出要求）同义。其余选项 conserve（果酱；蜜饯；保存；将…做成蜜饯；使守恒）、pall（幕；棺罩；遮盖物；覆盖；使乏味；走味）、corrode（侵蚀；损害；受腐蚀；起腐蚀作用）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-035",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: codicil",
+   "options": [
+    "fungicide",
+    "addendum",
+    "astronomy",
+    "portage"
+   ],
+   "answer": 1,
+   "explanation": "addendum：附录，附件；补遗；附加物，与 codicil（遗嘱的附录）同义。其余选项 fungicide（杀真菌剂）、portage（搬运；运输；转到陆上运输；经陆上运输绕过；转到陆上运输）、astronomy（天文学）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-036",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: cognizance",
+   "options": [
+    "jurisdiction",
+    "detour",
+    "detonation",
+    "renege"
+   ],
+   "answer": 0,
+   "explanation": "jurisdiction：司法权，审判权，管辖权；权限，权力，与 cognizance（审理，审判管辖权；认知；标志）同义。其余选项 renege（出牌违例；食言；违例出牌；否认）、detonation（爆炸；爆炸声；爆发）、detour（绕道；便道；使…绕道而行；绕道；迂回）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-037",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: collateral",
+   "options": [
+    "suffrage",
+    "pledge",
+    "steer",
+    "discourse"
+   ],
+   "answer": 1,
+   "explanation": "pledge：保证，誓言；抵押；抵押品，典当物；保证，许诺；用……抵押；举杯祝……健康，与 collateral（抵押品；[法] 担保品；旁系亲属；并行的；旁系的；附属的）同义。其余选项 steer（控制，引导；驾驶；驾驶，掌舵；行驶；阉牛）、suffrage（选举权；投票；参政权；代祷；赞成票）、discourse（论述；谈话；演讲；说出；演奏出；演说；谈论；讲述）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-038",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: comeuppance",
+   "options": [
+    "grammar",
+    "catechism",
+    "dissension",
+    "retribution"
+   ],
+   "answer": 3,
+   "explanation": "retribution：报应；惩罚；报答；报偿，与 comeuppance（因果报应，应得的惩罚）同义。其余选项 catechism（问答教学法；教义问答书）、dissension（纠纷；意见不合；争吵；倾轧）、grammar（语法；语法书）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-039",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: commandeer",
+   "options": [
+    "purchase",
+    "impel",
+    "confiscate",
+    "hack"
+   ],
+   "answer": 2,
+   "explanation": "confiscate：没收；充公；查抄；被没收的，与 commandeer（征用；霸占，没收；强取）同义。其余选项 impel（推动；驱使；激励）、purchase（购买；紧握；起重装置；购买；赢得；购买东西）、hack（砍，劈；出租马车；砍；出租；砍）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-040",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: compact",
+   "options": [
+    "pact",
+    "gear",
+    "detonation",
+    "decibel"
+   ],
+   "answer": 0,
+   "explanation": "pact：协定；公约；条约；契约，与 compact（合同，契约；小粉盒；紧凑的，紧密的；简洁的；使简洁；使紧密结合）同义。其余选项 detonation（爆炸；爆炸声；爆发）、gear（齿轮；装置，工具；传动装置；好极了；开动；搭上齿轮；使……适合；使……准备好；适合；搭上齿轮；开始工作）、decibel（分贝）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-041",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: compensate",
+   "options": [
+    "squall",
+    "leap",
+    "subpoena",
+    "recompense"
+   ],
+   "answer": 3,
+   "explanation": "recompense：赔偿；报酬；赔偿；酬谢；赔偿，与 compensate（补偿，赔偿；付报酬；补偿，赔偿；抵消）同义。其余选项 subpoena（传票；传唤，传审；传讯）、leap（跳，跳跃；飞跃；跳跃；跳跃，跳过；使跃过）、squall（暴风；麻烦；高声哭喊；尖叫；尖声叫着；大声哭喊；起风暴；嚎啕；尖叫）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-042",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: compensation",
+   "options": [
+    "fallow",
+    "smirk",
+    "indemnity",
+    "affect"
+   ],
+   "answer": 2,
+   "explanation": "indemnity：补偿，赔偿；保障；赔偿物，与 compensation（补偿；报酬；赔偿金）同义。其余选项 smirk（傻笑；假笑；得意的笑；以假笑表示；以傻笑表示；傻笑；假笑）、affect（情感；引起感情的因素；影响；感染；感动；假装；倾向；喜欢）、fallow（休耕地；休耕；休耕的；不活跃的；使（土地）休闲；潜伏）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-043",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: condemnation",
+   "options": [
+    "abscissa",
+    "petal",
+    "cement",
+    "conviction"
+   ],
+   "answer": 3,
+   "explanation": "conviction：定罪；确信；证明有罪；确信，坚定的信仰，与 condemnation（谴责；定罪；非难的理由；征用）同义。其余选项 abscissa（[数][天] 横坐标；横线）、cement（水泥；接合剂；巩固，加强；用水泥涂；接合；粘牢）、petal（花瓣）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-044",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: confiscate",
+   "options": [
+    "procession",
+    "code",
+    "pierce",
+    "impound"
+   ],
+   "answer": 3,
+   "explanation": "impound：没收；拘留；将…关在圈中，与 confiscate（没收；充公；查抄；被没收的）同义。其余选项 code（代码，密码；编码；法典；编码；制成法典；指定遗传密码）、pierce（刺穿；洞察；响彻；深深地打动；进入；透入）、procession（队伍，行列；一列，一排；列队行进；沿著……行进；列队行进）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-045",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: conspire",
+   "options": [
+    "peer",
+    "plot",
+    "staunch",
+    "trunk"
+   ],
+   "answer": 1,
+   "explanation": "plot：情节；图；阴谋；密谋；绘图；划分；标绘；密谋；策划；绘制，与 conspire（共谋；协力；[法] 密谋策划）同义。其余选项 peer（封为贵族；与…同等；凝视，盯着看；窥视；贵族；同等的人；同龄人）、staunch（坚定的；忠诚的；坚固的；止住；止血）、trunk（树干；躯干；象鼻；汽车车尾的行李箱；干线的；躯干的；箱子的；把…放入旅行箱内）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-046",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: constitution",
+   "options": [
+    "remit",
+    "swipe",
+    "smolder",
+    "charter"
+   ],
+   "answer": 3,
+   "explanation": "charter：宪章；执照；特许状；特许；包租；发给特许执照，与 constitution（宪法；体制；章程；构造；建立，组成；体格）同义。其余选项 smolder（阴燃；闷烧；闷烧；郁积）、swipe（猛击；尖刻的话；猛击；偷窃；刷…卡；猛打；大口喝酒）、remit（移交的事物；宽恕；免除；减轻；传送；使恢复原状；汇款；缓和）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-047",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: contentious",
+   "options": [
+    "occult",
+    "restless",
+    "moody",
+    "controversial"
+   ],
+   "answer": 3,
+   "explanation": "controversial：有争议的；有争论的，与 contentious（诉讼的；有异议的，引起争论的；爱争论的）同义。其余选项 moody（喜怒无常的；易怒的；郁郁寡欢的）、restless（焦躁不安的；不安宁的；得不到满足的）、occult（神秘的；超自然的；难以理解的；掩蔽；神秘学；被掩蔽）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-048",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: contravene",
+   "options": [
+    "plague",
+    "incense",
+    "worsen",
+    "infringe"
+   ],
+   "answer": 3,
+   "explanation": "infringe：侵犯；违反；破坏；侵犯；侵害，与 contravene（抵触；违反；反驳；否认）同义。其余选项 worsen（恶化；变得更坏；更坏；使恶化；使变得更坏）、incense（香；奉承；向…焚香；使…发怒；焚香）、plague（瘟疫；灾祸；麻烦；讨厌的人；折磨；使苦恼；使得灾祸）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-049",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: convention",
+   "options": [
+    "treaty",
+    "inverse",
+    "insanity",
+    "pound"
+   ],
+   "answer": 0,
+   "explanation": "treaty：条约，协议；谈判，与 convention（大会；[法] 惯例；[计] 约定；[法] 协定；习俗）同义。其余选项 insanity（疯狂；精神错乱；精神病；愚顽）、pound（英镑；重击，重击声；兽栏；拘留所；捣烂；敲打；监禁，拘留；连续重击，猛击）、inverse（相反；倒转；相反的；倒转的；使倒转；使颠倒）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-050",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: convict",
+   "options": [
+    "fleck",
+    "culprit",
+    "periscope",
+    "repetition"
+   ],
+   "answer": 1,
+   "explanation": "culprit：犯人，罪犯；被控犯罪的人，与 convict（罪犯；证明…有罪；宣告…有罪）同义。其余选项 fleck（斑点；微粒，小片；使起斑点；使有斑驳）、periscope（潜望镜）、repetition（重复；背诵；副本）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-051",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: corruption",
+   "options": [
+    "graft",
+    "zany",
+    "multinational",
+    "neutral"
+   ],
+   "answer": 0,
+   "explanation": "graft：移植；嫁接；渎职；移植；嫁接；贪污；（非正式）脚踏实地地埋头苦干，与 corruption（贪污，腐败；堕落）同义。其余选项 multinational（跨国公司的；多国的；跨国公司）、neutral（中立的，中性的；中立国的；非彩色的；中立国；中立者；非彩色；齿轮的空档）、zany（小丑；笨人；马屁精；滑稽的；古怪的；愚蠢的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-052",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: court",
+   "options": [
+    "seasoning",
+    "emulation",
+    "tribunal",
+    "howler"
+   ],
+   "answer": 2,
+   "explanation": "tribunal：法庭；裁决；法官席，与 court（法院；球场；朝廷；奉承；招致（失败、危险等）；向…献殷勤；设法获得；求爱）同义。其余选项 seasoning（调味品；佐料；风干；增添趣味的东西）、emulation（[计] 仿真；竞争；效法）、howler（大声叫喊者；嚎叫的人或动物；滑稽可笑的错误）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-053",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: culpability",
+   "options": [
+    "piazza",
+    "sucrose",
+    "trauma",
+    "guilt"
+   ],
+   "answer": 3,
+   "explanation": "guilt：犯罪，过失；内疚，与 culpability（可责；有过失；有罪）同义。其余选项 sucrose（[食品][有化] 蔗糖）、trauma（[外科] 创伤（由心理创伤造成精神上的异常）；外伤）、piazza（露天市场，广场；走廊）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-054",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: curator",
+   "options": [
+    "snapshot",
+    "thrill",
+    "academic",
+    "custodian"
+   ],
+   "answer": 3,
+   "explanation": "custodian：管理人；监护人；保管人，与 curator（馆长；监护人；管理者）同义。其余选项 academic（大学生，大学教师；学者；学术的；理论的；学院的）、snapshot（快照，快相；急射，速射；简单印象；给…拍快照；拍快照）、thrill（激动；震颤；紧张；使…颤动；使…紧张；使…感到兴奋或激动；颤抖；感到兴奋；感到紧张）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-055",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: deceit",
+   "options": [
+    "codex",
+    "skirt",
+    "reversible",
+    "deception"
+   ],
+   "answer": 3,
+   "explanation": "deception：欺骗，欺诈；骗术，与 deceit（欺骗；谎言；欺诈手段）同义。其余选项 reversible（可逆的；可撤消的；可反转的；双面布料）、skirt（裙子；绕过，回避；位于…边缘；沿边走，绕开；环绕）、codex（法典；古抄本；药典）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-056",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: deception",
+   "options": [
+    "arbitrariness",
+    "gravel",
+    "imposture",
+    "jesting"
+   ],
+   "answer": 2,
+   "explanation": "imposture：欺诈，欺骗；冒牌，与 deception（欺骗，欺诈；骗术）同义。其余选项 jesting（爱开玩笑的；打趣的；滑稽的；开玩笑；笑话；滑稽；开玩笑（jest的ing形式））、arbitrariness（任意，恣意；专断；霸道）、gravel（碎石；砂砾；用碎石铺；使船搁浅在沙滩上；使困惑）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-057",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: defalcate",
+   "options": [
+    "bait",
+    "steer",
+    "alien",
+    "graft"
+   ],
+   "answer": 3,
+   "explanation": "graft：移植；嫁接；渎职；移植；嫁接；贪污；（非正式）脚踏实地地埋头苦干，与 defalcate（盗用公款，挪用公款；贪污）同义。其余选项 bait（饵；诱饵；引诱；在…中放诱饵；折磨；中途休息）、alien（外国人，外侨；外星人；外国的；相异的，性质不同的；不相容的；让渡，转让）、steer（控制，引导；驾驶；驾驶，掌舵；行驶；阉牛）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-058",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: defame",
+   "options": [
+    "piddle",
+    "malign",
+    "abase",
+    "unnerve"
+   ],
+   "answer": 1,
+   "explanation": "malign：诽谤，污蔑；中伤，说坏话；恶意的，恶性的；有害的，与 defame（诽谤；中伤）同义。其余选项 abase（使…谦卑；降低…的品格；降低…的地位）、piddle（尿；浪费；撒尿；鬼混；挑食；做无聊事）、unnerve（使失去勇气；使身心交疲；使焦躁；使失常）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-059",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: defendant",
+   "options": [
+    "respondent",
+    "revise",
+    "traverse",
+    "sway"
+   ],
+   "answer": 0,
+   "explanation": "respondent：[法] 被告；应答者；回答的；应答的，与 defendant（被告；辩护的；为自己辩护的）同义。其余选项 revise（修订；校订；修订；校订；复习功课；修正；复习；校订）、traverse（穿过；横贯；横木；穿过；反对；详细研究；在…来回移动；横越；旋转；来回移动；横贯的）、sway（影响；摇摆；统治；影响；统治；使摇动；影响；摇摆）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-060",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: defraud",
+   "options": [
+    "retard",
+    "clangor",
+    "saturated",
+    "swindle"
+   ],
+   "answer": 3,
+   "explanation": "swindle：欺诈；骗局；诈骗；骗取；诈骗，与 defraud（进行诈骗（过去式defrauded，过去分词defrauded，现在分词defrauding，第三人称单数defrauds，名词defraudation）；欺骗）同义。其余选项 saturated（使渗透，使饱和（saturate的过去式）；饱和的；渗透的；深颜色的）、retard（延迟；阻止；延迟；阻止；妨碍；使减速；减慢；受到阻滞）、clangor（连续的铿锵声；丁当声；铿锵作响）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-061",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: delinquency",
+   "options": [
+    "wrongdoing",
+    "bitter",
+    "expediency",
+    "pageant"
+   ],
+   "answer": 0,
+   "explanation": "wrongdoing：坏事；不道德的行为，与 delinquency（行为不良，违法犯罪；失职，怠工）同义。其余选项 bitter（苦味；苦啤酒；苦的；痛苦的；尖刻的；充满仇恨的；使变苦；激烈地；严寒刺骨地）、expediency（方便，权宜；私利）、pageant（盛会；游行；虚饰；露天表演）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-062",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: deport",
+   "options": [
+    "bruise",
+    "precede",
+    "banish",
+    "scamp"
+   ],
+   "answer": 2,
+   "explanation": "banish：放逐；驱逐，与 deport（驱逐出境；举止；放逐）同义。其余选项 scamp（流氓；（昵称）顽皮的家伙；草率地做，对…草率行事；为人吝啬；节俭）、bruise（擦伤；挫伤；青肿；使受瘀伤；使受挫伤；擦伤；受伤）、precede（领先，在…之前；优于，高于；领先，在前面）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-063",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: depose",
+   "options": [
+    "handicap",
+    "megaphone",
+    "spatter",
+    "attest"
+   ],
+   "answer": 3,
+   "explanation": "attest：证明；证实；为…作证；证明；作证，与 depose（免职；作证；废黜；宣誓作证）同义。其余选项 handicap（障碍；不利条件，不利的因素；妨碍，阻碍；使不利）、spatter（溅；洒；泼溅的污迹；少量；溅；洒；污蔑；洒落；溅出水滴）、megaphone（扩音器，喇叭筒；用扩音器对…讲话；用扩音器传达）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-064",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: deposition",
+   "options": [
+    "testimony",
+    "kidney",
+    "streak",
+    "grope"
+   ],
+   "answer": 0,
+   "explanation": "testimony：[法] 证词，证言；证据，与 deposition（沉积物；矿床；革职；[律]（在法庭上的）宣誓作证，证词）同义。其余选项 kidney（[解剖] 肾脏；腰子；个性）、streak（条纹，线条；倾向；飞跑，疾驶；加上条纹；飞跑，疾驰；加条纹于）、grope（摸索；触摸；摸索；摸索；探索）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-065",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: detain",
+   "options": [
+    "introvert",
+    "presuppose",
+    "purge",
+    "intern"
+   ],
+   "answer": 3,
+   "explanation": "intern：实习生，实习医师；拘留，软禁；作实习医师，与 detain（拘留；留住；耽搁）同义。其余选项 introvert（内向的人；内翻的东西；成为内弯；成为性格内向的人；使内向；使内倾；使内弯）、purge（净化；泻药；净化；清洗；通便；净化；通便）、presuppose（假定；预料；以…为先决条件）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-066",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: devise",
+   "options": [
+    "tycoon",
+    "overlap",
+    "declination",
+    "bequest"
+   ],
+   "answer": 3,
+   "explanation": "bequest：遗产；遗赠，与 devise（遗赠；设计；想出；发明；图谋；遗赠给）同义。其余选项 declination（倾斜；偏差；衰微；下倾；赤纬；磁偏角）、tycoon（企业界大亨，巨头；巨富）、overlap（重叠；重复；部分重叠；部分的同时发生；与…重叠；与…同时发生）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-067",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: disbar",
+   "options": [
+    "debar",
+    "factor",
+    "adapt",
+    "boggle"
+   ],
+   "answer": 0,
+   "explanation": "debar：阻止；排除；防止，与 disbar（剥夺律师资格）同义。其余选项 factor（因素；要素；[物] 因数；代理人；把…作为因素计入；代理经营；把…分解成；做代理商）、adapt（适应；使适应；改编）、boggle（犹豫，退缩；惊奇；搞糟，弄坏；使……惊奇；使……困惑；犹豫，退缩；惊恐）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-068",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: discipline",
+   "options": [
+    "chastisement",
+    "mint",
+    "stride",
+    "provocative"
+   ],
+   "answer": 0,
+   "explanation": "chastisement：惩罚，与 discipline（学科；纪律；训练；惩罚；训练，训导；惩戒）同义。其余选项 mint（薄荷；[金融] 造币厂，巨款；铸造，铸币；完美的）、provocative（刺激物，挑拨物；兴奋剂；刺激的，挑拨的；气人的）、stride（大步；步幅；进展；跨过；大踏步走过；跨坐在…；跨；跨过；大步行走）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-069",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: disproof",
+   "options": [
+    "apprehension",
+    "refutation",
+    "vertigo",
+    "multiplicity"
+   ],
+   "answer": 1,
+   "explanation": "refutation：反驳；驳斥；辩驳，与 disproof（反证；反驳；反证物；反驳的证据）同义。其余选项 apprehension（理解；恐惧；逮捕；忧惧）、vertigo（晕头转向，[临床] 眩晕）、multiplicity（多样性；[物] 多重性）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-070",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: edict",
+   "options": [
+    "lapse",
+    "osteoarthritis",
+    "statute",
+    "personage"
+   ],
+   "answer": 2,
+   "explanation": "statute：[法] 法规；法令；条例，与 edict（法令；布告）同义。其余选项 personage（要人；角色；名士）、lapse（(一时的) 走神，判断错误）、osteoarthritis（[外科] 骨关节炎）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-071",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: embargo",
+   "options": [
+    "isolate",
+    "discomfort",
+    "ban",
+    "gladiator"
+   ],
+   "answer": 2,
+   "explanation": "ban：禁令，禁忌；禁止，取缔，与 embargo（禁止出入港口；禁止或限制贸易；征用或扣押；禁令；禁止；封港令）同义。其余选项 gladiator（斗剑者；古罗马公开表演的格斗者；争论者）、discomfort（不适，不安；不便之处；使……不舒服；使……不安）、isolate（[生物] 隔离种群；使隔离；使孤立；使绝缘；隔离的；孤立的；隔离；孤立）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-072",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: enact",
+   "options": [
+    "molest",
+    "legislate",
+    "tryst",
+    "chase"
+   ],
+   "answer": 1,
+   "explanation": "legislate：用立法规定；通过立法；立法；制定法律，与 enact（颁布；制定法律；扮演；发生）同义。其余选项 chase（追逐；追赶；追击；追逐；追捕；试图赢得；雕镂；追逐；追赶；奔跑）、molest（骚扰；调戏；干扰）、tryst（幽会，约会；约会，约定；与…幽会；约会）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-073",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: enjoin",
+   "options": [
+    "characterize",
+    "coddle",
+    "tend",
+    "prohibit"
+   ],
+   "answer": 3,
+   "explanation": "prohibit：阻止，禁止，与 enjoin（命令；吩咐；嘱咐；禁止）同义。其余选项 characterize（描绘…的特性；具有…的特征；塑造人物）、coddle（娇养；溺爱（等于mollycoddle）；用文火煮）、tend（照料，照管；趋向，倾向；照料，照顾）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-074",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: equity",
+   "options": [
+    "fairness",
+    "garble",
+    "visionary",
+    "clairvoyant"
+   ],
+   "answer": 0,
+   "explanation": "fairness：公平；美好；清晰；顺利性，与 equity（公平，公正；衡平法；普通股；抵押资产的净值）同义。其余选项 garble（断章取义；混淆；篡改；断章取义；歪曲；混淆）、clairvoyant（千里眼；有洞察力的人；透视的；有洞察力的）、visionary（空想家；梦想者；有眼力的人；梦想的；幻影的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-075",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: exculpate",
+   "options": [
+    "scourge",
+    "segment",
+    "absolve",
+    "misguided"
+   ],
+   "answer": 2,
+   "explanation": "absolve：免除；赦免；宣告…无罪，与 exculpate（开脱；使无罪）同义。其余选项 misguided（被误导的；使入歧途（misguide的过去分词））、scourge（鞭；灾祸；鞭子；苦难的根源；鞭打；蹂躏；严斥；痛斥）、segment（段；部分；分割）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-076",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: exculpation",
+   "options": [
+    "vindication",
+    "referendum",
+    "rabies",
+    "collegiality"
+   ],
+   "answer": 0,
+   "explanation": "vindication：辩护；证明无罪，与 exculpation（辩解；使无罪）同义。其余选项 rabies（[内科] 狂犬病，恐水病）、referendum（公民投票权；外交官请示书）、collegiality（共同掌权）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-077",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: fabricate",
+   "options": [
+    "abased",
+    "gore",
+    "valve",
+    "falsify"
+   ],
+   "answer": 3,
+   "explanation": "falsify：伪造；篡改；歪曲；证明...虚假；撒谎，与 fabricate（制造；伪造；装配）同义。其余选项 gore（淤血；三角形布；流出的血；刺伤；缝以补裆；顶）、valve（阀；[解剖] 瓣膜；真空管；活门；装阀于；以活门调节）、abased（使谦卑( abase的过去式和过去分词 ); 使感到羞耻; 使降低（地位、身份等）; <古>降下）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-078",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: foreclose",
+   "options": [
+    "dupe",
+    "castigate",
+    "bar",
+    "articulate"
+   ],
+   "answer": 2,
+   "explanation": "bar：条，棒；酒吧；障碍；法庭；除……外；禁止；阻拦，与 foreclose（阻止；排除；取消抵押品赎回权；取消抵押品赎回权）同义。其余选项 dupe（欺骗；愚弄（等于duplicate）；上当者；易受骗的人）、castigate（严惩；苛评；矫正；修订）、articulate（发音清晰的；口才好的；有关节的；清晰地发（音）；明确有力地表达；用关节连接；使相互连贯；发音；清楚地讲话；用关节连接起来；【动物学】有节体的动物）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-079",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: forge",
+   "options": [
+    "effect",
+    "fabricate",
+    "appraise",
+    "recede"
+   ],
+   "answer": 1,
+   "explanation": "fabricate：制造；伪造；装配，与 forge（熔炉，锻铁炉；铁工厂；伪造；锻造；前进；伪造；做锻工；前进）同义。其余选项 appraise（评价，鉴定；估价）、effect（影响；效果；作用；产生；达到目的）、recede（后退；减弱；撤回）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-080",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: forswear",
+   "options": [
+    "abjure",
+    "assess",
+    "tide",
+    "adjust"
+   ],
+   "answer": 0,
+   "explanation": "abjure：发誓放弃；公开放弃；避免，与 forswear（发誓抛弃；作伪证）同义。其余选项 adjust（调整，使…适合；校准；调整，校准；适应）、assess（评定；估价；对…征税）、tide（趋势，潮流；潮汐；随潮漂流）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-081",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: guarantee",
+   "options": [
+    "idiom",
+    "intercept",
+    "condiments",
+    "warranty"
+   ],
+   "answer": 3,
+   "explanation": "warranty：保证；担保；授权；（正当）理由，与 guarantee（保证；担保；保证人；保证书；抵押品；保证；担保）同义。其余选项 condiments（调味品（condiment的复数））、intercept（拦截；[数] 截距；截获的情报；拦截；截断；窃听）、idiom（成语，习语；土话）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-082",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: guilty",
+   "options": [
+    "culpable",
+    "ginger",
+    "numerous",
+    "undeserving"
+   ],
+   "answer": 0,
+   "explanation": "culpable：有罪的；该责备的；不周到的；应受处罚的，与 guilty（有罪的；内疚的）同义。其余选项 undeserving（不值得…的；不配受到的）、numerous（许多的，很多的）、ginger（姜；姜黄色；精力；有姜味；用姜给…调味；使某人有活力；姜黄色的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-083",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: harass",
+   "options": [
+    "dissimulate",
+    "oxidize",
+    "pester",
+    "segregate"
+   ],
+   "answer": 2,
+   "explanation": "pester：纠缠，烦扰；使烦恼，与 harass（使困扰；使烦恼；反复袭击）同义。其余选项 segregate（使隔离；使分离；在…实行种族隔离）、dissimulate（掩饰；假装；装糊涂）、oxidize（使氧化；使生锈；氧化）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-084",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: hearsay",
+   "options": [
+    "altiplano",
+    "shoal",
+    "peripatetic",
+    "rumor"
+   ],
+   "answer": 3,
+   "explanation": "rumor：谣言；传闻；谣传；传说，与 hearsay（传闻，谣言；传闻的，风闻的）同义。其余选项 peripatetic（走来走去的人；逍遥学派的人；漫游的；逍遥学派的）、shoal（浅滩，沙洲；鱼群；潜在危险；变浅；使变浅；驶入；浅的）、altiplano（高原）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-085",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: illegal",
+   "options": [
+    "fanciful",
+    "illicit",
+    "vegetarian",
+    "harmonious"
+   ],
+   "answer": 1,
+   "explanation": "illicit：违法的；不正当的，与 illegal（非法移民，非法劳工；[法] 非法的；违法的；违反规则的）同义。其余选项 harmonious（和谐的，和睦的；协调的；悦耳的）、fanciful（想像的；稀奇的）、vegetarian（素食者；食草动物；素食的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-086",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: illegitimate",
+   "options": [
+    "unequivocal",
+    "illegal",
+    "threadbare",
+    "eidetic"
+   ],
+   "answer": 1,
+   "explanation": "illegal：非法移民，非法劳工；[法] 非法的；违法的；违反规则的，与 illegitimate（非嫡出子；庶子；私生的；非法的；不合理的；认做私生子；认为违法）同义。其余选项 threadbare（磨破的；衣衫褴褛的；乏味的；俗套的）、eidetic（异常清晰的；极为逼真的）、unequivocal（明确的；不含糊的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-087",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: impinge",
+   "options": [
+    "spray",
+    "infringe",
+    "rip",
+    "shell"
+   ],
+   "answer": 1,
+   "explanation": "infringe：侵犯；违反；破坏；侵犯；侵害，与 impinge（撞击；侵犯；撞击）同义。其余选项 spray（喷雾；喷雾器；水沫；喷射；喷）、shell（壳，贝壳；炮弹；外形；剥皮；炮轰；剥落；设定命令行解释器的位置）、rip（裂口，裂缝；裂开，被撕裂；撕；锯）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-088",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: incarcerate",
+   "options": [
+    "tinker",
+    "confine",
+    "parry",
+    "crayon"
+   ],
+   "answer": 1,
+   "explanation": "confine：界限，边界;约束；限制；限制；禁闭，与 incarcerate（监禁的；禁闭的；监禁；下狱；禁闭）同义。其余选项 tinker（补锅匠；修补匠；焊锅；（美）小鲭鱼；做焊锅匠；焊补；笨手笨脚地做事；修补；粗修）、crayon（蜡笔，有色粉笔；以蜡笔作画，用颜色粉笔画）、parry（回避；挡开；闪避的回答；回避；挡开；回避；阻挡）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-089",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: incriminate",
+   "options": [
+    "part",
+    "infatuated",
+    "inculpate",
+    "suckle"
+   ],
+   "answer": 2,
+   "explanation": "inculpate：使连累；使负罪；控告，与 incriminate（控告；暗示...有罪）同义。其余选项 part（部分；角色；零件；一些；片段；部分的；分离；分配；分开；部分地；断裂；分手）、suckle（给…哺乳；吮吸；养育；吃奶）、infatuated（入迷的；昏头昏脑的；迷恋；使糊涂（infatuate的过去分词））均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-090",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: inculpate",
+   "options": [
+    "accuse",
+    "heal",
+    "specialize",
+    "fret"
+   ],
+   "answer": 0,
+   "explanation": "accuse：控告，指控；谴责；归咎于；指责；控告，与 inculpate（使连累；使负罪；控告）同义。其余选项 specialize（专门从事；详细说明；特化；使专门化；使适应特殊情况；详细说明）、fret（烦躁；焦急；磨损；烦恼；焦急；磨损；使烦恼；焦急；使磨损）、heal（治愈，痊愈；和解；痊愈）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-091",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: indemnify",
+   "options": [
+    "veer",
+    "recompense",
+    "ferment",
+    "buoy"
+   ],
+   "answer": 1,
+   "explanation": "recompense：赔偿；报酬；赔偿；酬谢；赔偿，与 indemnify（赔偿；保护；使免于受罚）同义。其余选项 buoy（[水运] 浮标；浮筒；救生圈；航标；使浮起；支撑；鼓励）、veer（转向；方向的转变；使转向；使顺风；使船尾向上风；转向；改变观点；风向顺时针转；调转船尾向上风）、ferment（使发酵；酝酿；使动乱；发酵；动乱；发酵；酵素；动乱）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-092",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: indemnity",
+   "options": [
+    "fatalism",
+    "reparation",
+    "disposal",
+    "quarter"
+   ],
+   "answer": 1,
+   "explanation": "reparation：赔偿；修理；赔款，与 indemnity（补偿，赔偿；保障；赔偿物）同义。其余选项 quarter（四分之一；四分之一；地区；季度；一刻钟；两角五分；节；将…四等分；供某人住宿；住宿；驻扎）、disposal（处理；支配；清理；安排）、fatalism（宿命论）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-093",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: infringe",
+   "options": [
+    "browse",
+    "specialized",
+    "wanton",
+    "transgress"
+   ],
+   "answer": 3,
+   "explanation": "transgress：违反；侵犯；犯罪；违反；违法；越界，与 infringe（侵犯；违反；破坏；侵犯；侵害）同义。其余选项 specialized（专业的；专门的；专攻（specialize的过去分词）；使…专门化；详细说明）、wanton（荡妇；水性杨花的女人；嬉戏的；繁茂的；荒唐的；无节制的；放纵的；挥霍；放肆；嬉戏；闲荡）、browse（浏览；吃草；浏览；吃草；漫不经心地看商品）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-094",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: infringement",
+   "options": [
+    "wobble",
+    "population",
+    "transgression",
+    "phial"
+   ],
+   "answer": 2,
+   "explanation": "transgression：[地质] 海侵；犯罪；违反；逸出，与 infringement（侵犯；违反）同义。其余选项 phial（小药瓶；小玻璃瓶；管形瓶）、wobble（摆动；摇晃；不稳定；使摇摆；使颤动；摇动；摇晃；摇摆；游移不定）、population（人口；[生物] 种群，[生物] 群体；全体居民）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-095",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: inquisition",
+   "options": [
+    "homogeneity",
+    "gaze",
+    "inquiry",
+    "ooze"
+   ],
+   "answer": 2,
+   "explanation": "inquiry：探究；调查；质询，与 inquisition（调查；宗教法庭；审讯）同义。其余选项 ooze（渗出；泄漏；[地质] 软泥）、homogeneity（同质；同种；同次性（等于homogeneousness））、gaze（凝视；注视）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-096",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: institute",
+   "options": [
+    "taut",
+    "initiate",
+    "vouchsafe",
+    "compliment"
+   ],
+   "answer": 1,
+   "explanation": "initiate：开始；新加入者，接受初步知识者；开始，创始；发起；使初步了解；新加入的；接受初步知识的，与 institute（学会，协会；学院；开始（调查）；制定；创立；提起（诉讼））同义。其余选项 vouchsafe（允诺；赐予；屈尊；俯就）、compliment（恭维；称赞；问候；致意；道贺；恭维；称赞）、taut（拉紧的；紧张的；整洁的；使纠缠；使缠结）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-097",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: intercede",
+   "options": [
+    "mediate",
+    "capsize",
+    "elate",
+    "slight"
+   ],
+   "answer": 0,
+   "explanation": "mediate：调解；斡旋；居中；调停；传达；间接的；居间的，与 intercede（调解，调停；求情，说项）同义。其余选项 capsize（倾覆（特指船）；翻覆；弄翻；翻；倾覆；翻覆）、slight（怠慢；轻蔑；轻微的，少量的；脆弱的；细长的；不重要的；轻视，忽略；怠慢）、elate（得意的；使…欢欣；使…兴高采烈）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-098",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: interlope",
+   "options": [
+    "abnegate",
+    "corrugated",
+    "intrude",
+    "circulate"
+   ],
+   "answer": 2,
+   "explanation": "intrude：闯入；侵入；侵扰；把…强加；把…硬挤，与 interlope（闯入；干涉；[法] 侵占他人权益）同义。其余选项 abnegate（放弃；舍弃；禁忌）、corrugated（波纹的；缩成皱纹的；有瓦楞的；（使）起皱纹（corrugate的过去式））、circulate（使循环；使流通；使传播；传播，流传；循环；流通）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-099",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: intimidate",
+   "options": [
+    "wrought",
+    "threaten",
+    "innuendo",
+    "topple"
+   ],
+   "answer": 1,
+   "explanation": "threaten：威胁；恐吓；预示；威胁；可能来临，与 intimidate（恐吓，威胁；胁迫）同义。其余选项 innuendo（暗讽，讽刺；影射；暗示，旁敲侧击地表达；影射；说讽刺话）、wrought（锻造的；加工的；精细的；工作（work的过去分词）；wreak的过去分词）、topple（推翻；颠覆；使倒塌；倾倒；倒塌；摇摇欲坠）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-100",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: irreconcilable",
+   "options": [
+    "incompatible",
+    "ecliptic",
+    "deciduous",
+    "self-sufficient"
+   ],
+   "answer": 0,
+   "explanation": "incompatible：互不相容的人或事物；不相容的；矛盾的；不能同时成立的，与 irreconcilable（矛盾的；不能和解的；不能协调的）同义。其余选项 deciduous（落叶性的，脱落性的；非永久性的）、self-sufficient（自给自足的；极为自负的；过于自信的）、ecliptic（黄道；黄道的；（日或月）食的；蚀的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-101",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: judicial",
+   "options": [
+    "circular",
+    "fateful",
+    "lean",
+    "forensic"
+   ],
+   "answer": 3,
+   "explanation": "forensic：法院的；辩论的；适于法庭的，与 judicial（公正的，明断的；法庭的；审判上的）同义。其余选项 fateful（重大的；决定性的；宿命的）、lean（倾斜；倚靠；倾向；依赖；瘦的；贫乏的，歉收的；使倾斜；瘦肉；倾斜；倾斜度）、circular（通知，传单；循环的；圆形的；间接的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-102",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: larceny",
+   "options": [
+    "theft",
+    "nucleus",
+    "remainder",
+    "autopsy"
+   ],
+   "answer": 0,
+   "explanation": "theft：盗窃；偷；赃物，与 larceny（盗窃；盗窃罪）同义。其余选项 remainder（[数] 余数，残余；剩余物；其余的人；剩余的；吃剩的；廉价出售；削价出售）、autopsy（验尸；[病理][特医] 尸体解剖；[病理][特医] 尸体剖检）、nucleus（核，核心；原子核）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-103",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: legalese",
+   "options": [
+    "verity",
+    "motile",
+    "jargon",
+    "model"
+   ],
+   "answer": 2,
+   "explanation": "jargon：行话，术语；黄锆石，与 legalese（法律术语，法律措辞）同义。其余选项 model（模型；典型；模范；模特儿；样式；模拟；塑造；模仿；做模型；做模特儿；模范的；作模型用的）、motile（[生理] 能动的；显示活力的；运动型）、verity（真实；真理；事实；真实性）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-104",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: liability",
+   "options": [
+    "barbecue",
+    "obligation",
+    "placard",
+    "pertinence"
+   ],
+   "answer": 1,
+   "explanation": "obligation：义务；职责；债务，与 liability（责任；债务；倾向；可能性；不利因素）同义。其余选项 barbecue（烤肉；吃烤肉的野宴；烧烤；烤肉）、placard（海报，标语牌；招贴；张贴，悬挂；公布；张贴公告于；张贴公告）、pertinence（针对性；有关性，相关性）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-105",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: litigation",
+   "options": [
+    "prosecution",
+    "sphere",
+    "allowance",
+    "reclaim"
+   ],
+   "answer": 0,
+   "explanation": "prosecution：起诉，检举；进行；经营，与 litigation（诉讼；起诉）同义。其余选项 allowance（津贴，零用钱；允许；限额；定量供应）、reclaim（改造，感化；再生胶；开拓；回收再利用；改造某人，使某人悔改；抗议，喊叫）、sphere（范围；球体；球体的；包围；放入球内；使…成球形）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-106",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: malefactor",
+   "options": [
+    "concerto",
+    "pen",
+    "culprit",
+    "rendezvous"
+   ],
+   "answer": 2,
+   "explanation": "culprit：犯人，罪犯；被控犯罪的人，与 malefactor（作恶者；罪犯；坏人）同义。其余选项 concerto（协奏曲）、pen（钢笔；作家；围栏；写；关入栏中）、rendezvous（约会；约会地点；集结地；会合；约会；在指定地点与…相会）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-107",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: malfeasance",
+   "options": [
+    "conundrum",
+    "wrongdoing",
+    "deserter",
+    "exaltation"
+   ],
+   "answer": 1,
+   "explanation": "wrongdoing：坏事；不道德的行为，与 malfeasance（渎职，违法行为；不正当，坏事）同义。其余选项 conundrum（难题；谜语）、deserter（逃兵；背弃者；[劳经] 擅离职守者；脱党者）、exaltation（得意洋洋，欣喜；提拔；举起）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-108",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: malign",
+   "options": [
+    "fig",
+    "calumniate",
+    "amend",
+    "index"
+   ],
+   "answer": 1,
+   "explanation": "calumniate：诽谤；中伤；诬蔑，与 malign（诽谤，污蔑；中伤，说坏话；恶意的，恶性的；有害的）同义。其余选项 index（指标；指数；索引；指针；指出；编入索引中；做索引）、fig（无花果；无花果树；少许，一些；无价值的东西；服装；打扮；使马跑快）、amend（修改；改善，改进；改正，改善；改过自新）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-109",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: merger",
+   "options": [
+    "balm",
+    "profile",
+    "ointment",
+    "consolidation"
+   ],
+   "answer": 3,
+   "explanation": "consolidation：巩固；合并；团结，与 merger（（企业等的）合并；并购；吸收（如刑法中重罪吸收轻罪））同义。其余选项 profile（侧面；轮廓；外形；剖面；简况；描…的轮廓；扼要描述；给出轮廓）、balm（香油；镇痛软膏；香峰草，香树膏）、ointment（药膏；[药] 油膏）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-110",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: mortgage",
+   "options": [
+    "puddle",
+    "pledge",
+    "sod",
+    "cellar"
+   ],
+   "answer": 1,
+   "explanation": "pledge：保证，誓言；抵押；抵押品，典当物；保证，许诺；用……抵押；举杯祝……健康，与 mortgage（抵押；房屋抵押贷款）同义。其余选项 sod（草地；草皮；铺上草皮；以生草土覆盖；铺草皮于）、puddle（水坑，泥潭；胶土（由粘土与水和成，不透水）；使泥泞，搅浑；把…捣制成胶土；搅炼；用胶土填塞；搅泥浆；在水坑中嬉戏）、cellar（地窖；酒窖；地下室；把…藏入地窖）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-111",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: mulct",
+   "options": [
+    "defection",
+    "cull",
+    "objectivity",
+    "forfeit"
+   ],
+   "answer": 3,
+   "explanation": "forfeit：罚金；没收物；丧失的东西；（因犯罪、失职、违约等）丧失（权利、名誉、生命等）；因受罚而丧失的；被没收的，与 mulct（抢夺，诈取；处以罚金；罚金）同义。其余选项 defection（背叛；缺点；变节；脱党）、objectivity（客观；客观性）、cull（剔出来杀掉的动物；拣出的等外品；精选；采集（鲜花等）；剔除）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-112",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: nugatory",
+   "options": [
+    "sallow",
+    "void",
+    "bungling",
+    "tawny"
+   ],
+   "answer": 1,
+   "explanation": "void：空虚；空间；空隙；空的；无效的；无人的；使无效；排放，与 nugatory（无价值的；琐碎的；无效的；无法律效力的）同义。其余选项 bungling（拙劣的工作；笨拙的；粗劣的；拙劣地工作（bungle的现在分词））、sallow（黄华柳；黄华柳细枝；气色不好的；灰黄色的；成土色；使……变成土色）、tawny（黄褐色；茶色；黄褐色的；茶色的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-113",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: oath",
+   "options": [
+    "pledge",
+    "politics",
+    "glossa",
+    "vim"
+   ],
+   "answer": 0,
+   "explanation": "pledge：保证，誓言；抵押；抵押品，典当物；保证，许诺；用……抵押；举杯祝……健康，与 oath（誓言，誓约；诅咒，咒骂）同义。其余选项 glossa（舌，（昆虫的）中唇舌）、vim（精力，活力；精神，生气）、politics（政治，政治学；政治活动；政纲）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-114",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: objection",
+   "options": [
+    "ciliate",
+    "acuity",
+    "protest",
+    "weld"
+   ],
+   "answer": 2,
+   "explanation": "protest：抗议；表示抗议的；抗议性的；抗议；断言，与 objection（异议，反对；缺陷，缺点；妨碍；拒绝的理由）同义。其余选项 acuity（敏锐；尖锐；剧烈）、ciliate（纤毛虫；有纤毛的）、weld（焊接；焊接点；焊接；使结合；使成整体；焊牢）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-115",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: offense",
+   "options": [
+    "chart",
+    "loam",
+    "tailor",
+    "transgression"
+   ],
+   "answer": 3,
+   "explanation": "transgression：[地质] 海侵；犯罪；违反；逸出，与 offense（犯罪，过错；进攻；触怒；引起反感的事物）同义。其余选项 chart（图表；海图；图纸；排行榜；绘制…的图表；在海图上标出；详细计划；记录；记述；跟踪（进展或发展）、tailor（裁缝；剪裁；使合适；做裁缝）、loam（壤土；肥土（含有黏土、沙和有机物质的土地）；亚黏土；用壤土填）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-116",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: ordinance",
+   "options": [
+    "edict",
+    "cordon",
+    "hexagon",
+    "suburb"
+   ],
+   "answer": 0,
+   "explanation": "edict：法令；布告，与 ordinance（条例；法令；圣餐礼）同义。其余选项 hexagon（六角形，六边形；成六角的；成六边的）、cordon（警戒线；绶带；束带层；用警戒线围住；包围隔离）、suburb（郊区；边缘）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-117",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: patent",
+   "options": [
+    "irradiate",
+    "perishable",
+    "proprietary",
+    "missile"
+   ],
+   "answer": 2,
+   "explanation": "proprietary：所有权；所有人；所有的；专利的；私人拥有的，与 patent（专利权；执照；专利品；专利的；新奇的；显然的；授予专利；取得…的专利权）同义。其余选项 irradiate（发光的；照耀；使灿烂；启发；放射；使某物生辉；照射）、perishable（容易腐坏的东西；易腐坏的；易毁灭的；会枯萎的）、missile（导弹；投射物；导弹的；可投掷的；用以发射导弹的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-118",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: penal",
+   "options": [
+    "seductive",
+    "minuscule",
+    "striate",
+    "punitive"
+   ],
+   "answer": 3,
+   "explanation": "punitive：惩罚性的；刑罚的，与 penal（刑事的；刑罚的）同义。其余选项 seductive（有魅力的；性感的；引人注意的）、striate（有条纹的；加条纹，加条痕）、minuscule（小写字；草写小字；极小的；用草写小字写的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-119",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: peremptory",
+   "options": [
+    "moody",
+    "imperative",
+    "equestrian",
+    "clutch"
+   ],
+   "answer": 1,
+   "explanation": "imperative：必要的事；命令；需要；规则；[语]祈使语气；必要的，不可避免的；紧急的；命令的，专横的；势在必行的；[语]祈使的，与 peremptory（强制的；绝对的；断然的；专横的）同义。其余选项 clutch（离合器；控制；手；紧急关头；抓住；紧握；没有手提带或背带的；紧要关头的；攫；企图抓住）、equestrian（骑手；骑马者；马的；骑马的；骑术的）、moody（喜怒无常的；易怒的；郁郁寡欢的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-120",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: perjure",
+   "options": [
+    "abash",
+    "goad",
+    "shilly-shally",
+    "forswear"
+   ],
+   "answer": 3,
+   "explanation": "forswear：发誓抛弃；作伪证，与 perjure（作伪证；使发伪誓；使破坏誓言）同义。其余选项 abash（使困窘；使羞愧；使局促不安）、shilly-shally（犹豫不决；优柔寡断；慢吞吞地；犹豫不决地；犹豫不决的；优柔寡断的；犹豫不决；踌躇；优柔寡断）、goad（刺激；（赶牲口用的）刺棒；激励；刺激；激励；用刺棒驱赶；煽动）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-121",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: petitioner",
+   "options": [
+    "fleck",
+    "pundit",
+    "plaintiff",
+    "aura"
+   ],
+   "answer": 2,
+   "explanation": "plaintiff：原告，与 petitioner（请愿人；诉愿人；（英）离婚案原告）同义。其余选项 aura（光环；气氛；（中风等的）预兆；气味）、fleck（斑点；微粒，小片；使起斑点；使有斑驳）、pundit（专家；博学者；梵文学者）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-122",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: pillage",
+   "options": [
+    "plunder",
+    "wink",
+    "negate",
+    "rescue"
+   ],
+   "answer": 0,
+   "explanation": "plunder：抢夺；战利品；掠夺品；掠夺；抢劫；侵吞；掠夺；盗窃，与 pillage（掠夺；掠夺物；掠夺；抢劫）同义。其余选项 rescue（营救；援救；解救；营救；援救）、negate（否定；取消；使无效；否定；否认；无效；对立面；反面）、wink（眨眼；使眼色；闪烁；瞬间；眨眼；眨眼；使眼色；闪烁）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-123",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: plead",
+   "options": [
+    "defend",
+    "quail",
+    "disgust",
+    "undertake"
+   ],
+   "answer": 0,
+   "explanation": "defend：保卫；防守；辩护；防护，与 plead（借口；为...辩护；托称；恳求；辩护）同义。其余选项 quail（鹌鹑；畏缩，胆怯；感到恐惧）、disgust（厌恶，嫌恶；使厌恶；使作呕）、undertake（承担，保证；从事；同意；试图）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-124",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: pledge",
+   "options": [
+    "conversion",
+    "continental",
+    "drip",
+    "guarantee"
+   ],
+   "answer": 3,
+   "explanation": "guarantee：保证；担保；保证人；保证书；抵押品；保证；担保，与 pledge（保证，誓言；抵押；抵押品，典当物；保证，许诺；用……抵押；举杯祝……健康）同义。其余选项 drip（水滴，滴水声；静脉滴注；使人厌烦的人；使滴下；溢出，发出；滴下；充满；漏下）、continental（欧洲人；大陆的；大陆性的）、conversion（转换；变换；[金融] 兑换；改变信仰）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-125",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: prohibition",
+   "options": [
+    "muck",
+    "roadblock",
+    "ban",
+    "cleaver"
+   ],
+   "answer": 2,
+   "explanation": "ban：禁令，禁忌；禁止，取缔，与 prohibition（禁止；禁令；禁酒；诉讼中止令）同义。其余选项 roadblock（路障；障碍物；设置路障）、cleaver（切肉刀；[五金] 劈刀）、muck（淤泥；垃圾；肥料；品质低劣的东西；弄脏；施肥；清除…的污物；闲逛；鬼混）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-126",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: proponent",
+   "options": [
+    "nonpareil",
+    "advocate",
+    "ectoderm",
+    "pen"
+   ],
+   "answer": 1,
+   "explanation": "advocate：提倡者；支持者；律师；提倡，主张，拥护，与 proponent（支持者；建议者；提出认证遗嘱者）同义。其余选项 ectoderm（外胚层）、pen（钢笔；作家；围栏；写；关入栏中）、nonpareil（无可匹敌的人；极品；无比的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-127",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: provisory",
+   "options": [
+    "radiometric",
+    "venomous",
+    "haphazard",
+    "conditional"
+   ],
+   "answer": 3,
+   "explanation": "conditional：条件句；条件语；有条件的；假定的，与 provisory（[法] 有附带条件的，有附文的；临时的）同义。其余选项 venomous（有毒的；恶毒的；分泌毒液的；怨恨的）、haphazard（偶然；偶然事件；偶然的；随便的；无计划的；偶然地；随意地）、radiometric（放射性测量的；辐射度的；辐射测量的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-128",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: punishment",
+   "options": [
+    "fury",
+    "maverick",
+    "librarianship",
+    "discipline"
+   ],
+   "answer": 3,
+   "explanation": "discipline：学科；纪律；训练；惩罚；训练，训导；惩戒，与 punishment（惩罚；严厉对待，虐待）同义。其余选项 maverick（没打烙印的动物；持不同意见的人；用不正当手段获取；迷途；背离；未打烙印的；行为不合常规的；特立独行的）、librarianship（图书馆事业；图书馆管理员职位；图书馆管理业务）、fury（狂怒；暴怒；激怒者）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-129",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: recompense",
+   "options": [
+    "depressed",
+    "redress",
+    "staunch",
+    "naysay"
+   ],
+   "answer": 1,
+   "explanation": "redress：救济；赔偿；矫正；救济；赔偿；纠正；重新调整，与 recompense（赔偿；报酬；赔偿；酬谢；赔偿）同义。其余选项 depressed（沮丧的；萧条的；压低的；使沮丧；使萧条（depress的过去式和过去分词形式）；压低）、naysay（拒绝；否认）、staunch（坚定的；忠诚的；坚固的；止住；止血）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-130",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: reconcilable",
+   "options": [
+    "graduated",
+    "proscriptive",
+    "compatible",
+    "vestigial"
+   ],
+   "answer": 2,
+   "explanation": "compatible：兼容的；能共处的；可并立的，与 reconcilable（不矛盾的；可和解的；可调和的）同义。其余选项 graduated（使毕业；毕业（graduate的过去分词）；使…升级；累进的；分等级的；毕了业的；为毕业生设立的）、vestigial（退化的；残余的；发育不全的）、proscriptive（放逐的；剥夺人权的；禁止的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-131",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: redress",
+   "options": [
+    "background",
+    "yearn",
+    "ejaculate",
+    "remedy"
+   ],
+   "answer": 3,
+   "explanation": "remedy：补救；治疗；赔偿；补救；治疗；纠正，与 redress（救济；赔偿；矫正；救济；赔偿；纠正；重新调整）同义。其余选项 yearn（渴望，向往；思念，想念；怀念；同情，怜悯）、ejaculate（一次射出的精液；突然说出；射出；射精；射出液体）、background（背景；隐蔽的位置；背景的；发布背景材料的；作…的背景）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-132",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: reimburse",
+   "options": [
+    "outmaneuver",
+    "soar",
+    "compensate",
+    "indent"
+   ],
+   "answer": 2,
+   "explanation": "compensate：补偿，赔偿；付报酬；补偿，赔偿；抵消，与 reimburse（偿还；赔偿）同义。其余选项 indent（缩进；订货单；凹痕；契约；切割成锯齿状；定货；缩排；印凹痕）、soar（高飞；高涨；高飞；高耸；往上飞舞）、outmaneuver（以计谋胜过；运用策略击败）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-133",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: rejoinder",
+   "options": [
+    "apologist",
+    "lance",
+    "retort",
+    "variation"
+   ],
+   "answer": 2,
+   "explanation": "retort：反驳，顶嘴；曲颈瓶；反驳，回嘴；反驳，反击，与 rejoinder（反驳；回答；（被告的）[法] 第二次答辩）同义。其余选项 variation（变化；[生物] 变异，变种）、apologist（辩护者；护教论者；辨惑学专家（等于apologete））、lance（长矛；执矛战士；柳叶刀；以长矛攻击；用柳叶刀割开；冲进；急速前进）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-134",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: remedy",
+   "options": [
+    "fretwork",
+    "kaleidoscope",
+    "reparation",
+    "commentator"
+   ],
+   "answer": 2,
+   "explanation": "reparation：赔偿；修理；赔款，与 remedy（补救；治疗；赔偿；补救；治疗；纠正）同义。其余选项 commentator（评论员，解说员；实况播音员；时事评论者）、kaleidoscope（万花筒；千变万化）、fretwork（[建] 浮雕细工；回纹装饰）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-135",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: reprieve",
+   "options": [
+    "palpitation",
+    "monogram",
+    "respite",
+    "denouement"
+   ],
+   "answer": 2,
+   "explanation": "respite：缓解；暂缓；暂时的休息；缓期执行；使缓解；使暂缓；使延期；缓期执行，与 reprieve（暂缓；缓刑；缓期执行；暂时解救）同义。其余选项 monogram（交织文字；将姓名的首字母组成的组合图案；把交织字母印绣刻于）、denouement（结局；终场）、palpitation（[内科] 心悸；跳动；颤动）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-136",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: rescind",
+   "options": [
+    "deforest",
+    "accommodate",
+    "anguish",
+    "revoke"
+   ],
+   "answer": 3,
+   "explanation": "revoke：有牌不跟；撤回，取消；废除，与 rescind（解除；废除；撤回）同义。其余选项 deforest（采伐森林；清除…上的树林）、anguish（痛苦；苦恼；使极度痛苦；感到极度的痛苦）、accommodate（适应；调解；容纳；使适应；供应；调解）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-137",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: rescript",
+   "options": [
+    "overbalance",
+    "anemia",
+    "bridle",
+    "ordinance"
+   ],
+   "answer": 3,
+   "explanation": "ordinance：条例；法令；圣餐礼，与 rescript（法令；布告；抄件）同义。其余选项 bridle（缰绳；马勒；系带；约束物；控制；给装马勒；昂首表示轻蔑；生气）、overbalance（超额；超量；不平衡；使失去均衡；使过重；失去平衡）、anemia（贫血；贫血症）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-138",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: retribution",
+   "options": [
+    "punishment",
+    "avatar",
+    "ethylene",
+    "quibble"
+   ],
+   "answer": 0,
+   "explanation": "punishment：惩罚；严厉对待，虐待，与 retribution（报应；惩罚；报答；报偿）同义。其余选项 quibble（谬论；双关语；遁辞；诡辩；挑剔；说模棱两可的话；对…诡辩）、ethylene（乙烯）、avatar（电影《阿凡达》）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-139",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: revoke",
+   "options": [
+    "adjust",
+    "braid",
+    "abrogate",
+    "fetishize"
+   ],
+   "answer": 2,
+   "explanation": "abrogate：废除；取消，与 revoke（有牌不跟；撤回，取消；废除）同义。其余选项 braid（辫子；穗带；发辫；编织）、fetishize（盲目迷恋；以…为偶像）、adjust（调整，使…适合；校准；调整，校准；适应）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-140",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: sadistic",
+   "options": [
+    "hierarchic",
+    "subtle",
+    "factorial",
+    "brutal"
+   ],
+   "answer": 3,
+   "explanation": "brutal：残忍的；野蛮的，不讲理的，与 sadistic（虐待狂的；残酷成性的）同义。其余选项 factorial（[数] 阶乘；因子的，阶乘的）、subtle（微妙的；精细的；敏感的；狡猾的；稀薄的）、hierarchic（分层的；分级的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-141",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: security",
+   "options": [
+    "aquarium",
+    "radiant",
+    "interaction",
+    "collateral"
+   ],
+   "answer": 3,
+   "explanation": "collateral：抵押品；[法] 担保品；旁系亲属；并行的；旁系的；附属的，与 security（安全；保证；证券；抵押品；安全的；保安的；保密的）同义。其余选项 interaction（相互作用；[数] 交互作用；互动）、radiant（光点；发光的物体；辐射的；容光焕发的；光芒四射的）、aquarium（水族馆；养鱼池；玻璃缸）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-142",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: sequester",
+   "options": [
+    "induct",
+    "confiscate",
+    "economize",
+    "gush"
+   ],
+   "answer": 1,
+   "explanation": "confiscate：没收；充公；查抄；被没收的，与 sequester（使隔绝；使隐退；没收，扣押）同义。其余选项 induct（引导；感应；使…就职；征召入伍）、gush（涌出；迸发；涌出；迸出）、economize（节约，节省；有效地利用）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-143",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: skulduggery",
+   "options": [
+    "catharsis",
+    "altimeter",
+    "deception",
+    "axis"
+   ],
+   "answer": 2,
+   "explanation": "deception：欺骗，欺诈；骗术，与 skulduggery（作假；欺诈；诡计）同义。其余选项 altimeter（测高仪，高度计）、catharsis（[医] 泻法，导泻；净化；精神发泄）、axis（轴；轴线；轴心国）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-144",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: slander",
+   "options": [
+    "aureole",
+    "qualms",
+    "aspersion",
+    "seal"
+   ],
+   "answer": 2,
+   "explanation": "aspersion：中伤，诽谤；洒水，与 slander（诽谤；中伤；诽谤；造谣中伤）同义。其余选项 seal（密封；印章；海豹；封条；标志；密封；盖章；猎海豹）、aureole（光环；光轮；晕（等于aureola）；以光圈围绕）、qualms（良心之谴责；不安）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-145",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: slanderous",
+   "options": [
+    "libelous",
+    "bivalve",
+    "mute",
+    "upfront"
+   ],
+   "answer": 0,
+   "explanation": "libelous：诽谤的；损害名誉的；用言语中伤他人的，与 slanderous（诽谤的；诽谤性的；中伤的）同义。其余选项 mute（哑的；沉默的；无声的；减弱……的声音；使……柔和；哑巴；弱音器；闭锁音）、upfront（预付的；在前面的；正直的，坦率的；在前面；提前支付（工资））、bivalve（双壳贝；[无脊椎] 双壳类动物；双壳的；两瓣的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-146",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: successor",
+   "options": [
+    "heir",
+    "adamant",
+    "stupefaction",
+    "colloquium"
+   ],
+   "answer": 0,
+   "explanation": "heir：[法] 继承人；后嗣；嗣子，与 successor（继承者；后续的事物）同义。其余选项 colloquium（讨论会；专题座谈会）、adamant（坚硬的东西；坚石；固执的，坚强的；坚定不移的；坚硬无比的）、stupefaction（麻醉；昏迷；麻木状态）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-147",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: support",
+   "options": [
+    "narcissist",
+    "maintenance",
+    "clam",
+    "oblation"
+   ],
+   "answer": 1,
+   "explanation": "maintenance：维护，维修；保持；生活费用，与 support（支持，维持；支援，供养；支持者，支撑物；支持，支撑，支援；扶持，帮助；赡养，供养）同义。其余选项 clam（蛤；沉默寡言的人；钳子；捞蛤；保持沉默，闭嘴不言）、oblation（祭品，奉献物）、narcissist（自我陶醉者）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-148",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: swindle",
+   "options": [
+    "ennui",
+    "balm",
+    "imposture",
+    "impatience"
+   ],
+   "answer": 2,
+   "explanation": "imposture：欺诈，欺骗；冒牌，与 swindle（欺诈；骗局；诈骗；骗取；诈骗）同义。其余选项 ennui（（法）厌倦，无聊；倦怠）、impatience（急躁；无耐心）、balm（香油；镇痛软膏；香峰草，香树膏）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-149",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: terrorize",
+   "options": [
+    "verse",
+    "baste",
+    "intimidate",
+    "strut"
+   ],
+   "answer": 2,
+   "explanation": "intimidate：恐吓，威胁；胁迫，与 terrorize（使…恐怖；实施恐怖统治；恐吓）同义。其余选项 verse（诗，诗篇；韵文；诗节；作诗；使熟练，使精通）、strut（支柱；高视阔步；炫耀；在…上趾高气扬地走；给…加支撑；高视阔步；趾高气扬地走）、baste（调味品；涂抹液；粗缝；在…上涂油；狠揍；大骂）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-150",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: testament",
+   "options": [
+    "mutation",
+    "bibliomania",
+    "drunkenness",
+    "will"
+   ],
+   "answer": 3,
+   "explanation": "will：意志；决心；情感；遗嘱；意图；心愿；决心要；遗赠；用意志力使；愿意；下决心；aux. 将；愿意；必须，与 testament（[法] 遗嘱；圣约；确实的证明）同义。其余选项 drunkenness（醉态；酒醉）、bibliomania（藏书癖，藏书狂; 集书狂）、mutation（[遗] 突变；变化；元音变化）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-151",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: threaten",
+   "options": [
+    "brake",
+    "terrorize",
+    "blare",
+    "disenfranchise"
+   ],
+   "answer": 1,
+   "explanation": "terrorize：使…恐怖；实施恐怖统治；恐吓，与 threaten（威胁；恐吓；预示；威胁；可能来临）同义。其余选项 brake（闸，刹车；阻碍；刹车）、disenfranchise（剥夺…的公民权（等于disfranchise））、blare（嘟嘟声；号声；巨响；嘟嘟地发出；高声发出；发嘟嘟声；发出响而刺耳的声音）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-152",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: traduce",
+   "options": [
+    "lash",
+    "canned",
+    "slander",
+    "frieze"
+   ],
+   "answer": 2,
+   "explanation": "slander：诽谤；中伤；诽谤；造谣中伤，与 traduce（中伤；诽谤；背叛）同义。其余选项 lash（鞭打；冲击；摆动；扎捆；煽动；讽刺；鞭打；猛击；急速甩动；鞭打；睫毛；鞭子；责骂；讽刺）、canned（罐装的；录音的；装于罐头（can的过去分词））、frieze（带状物；起绒粗呢；使起绒毛）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-153",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: transgress",
+   "options": [
+    "lucubrate",
+    "apogee",
+    "violate",
+    "importune"
+   ],
+   "answer": 2,
+   "explanation": "violate：违反；侵犯，妨碍；亵渎，与 transgress（违反；侵犯；犯罪；违反；违法；越界）同义。其余选项 apogee（最高点，极点；远地点；位于远地点；位于最高点）、importune（强求；一再向某人要求；强求；胡搅蛮缠）、lucubrate（深入研究；刻苦用功；专心著作）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-154",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: tribunal",
+   "options": [
+    "saddle",
+    "dupe",
+    "squelch",
+    "forum"
+   ],
+   "answer": 3,
+   "explanation": "forum：论坛，讨论会；法庭；公开讨论的广场，与 tribunal（法庭；裁决；法官席）同义。其余选项 dupe（欺骗；愚弄（等于duplicate）；上当者；易受骗的人）、squelch（噪声控制；嘎吱声；压倒对方的反驳；压碎的一堆；嘎吱作响；消除；镇压；压碎；使…咯吱咯吱的响）、saddle（鞍，鞍状物；车座；拖具；承受；使负担；装以马鞍；跨上马鞍）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-155",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: unimpeachable",
+   "options": [
+    "quintessential",
+    "irreproachable",
+    "inappreciable",
+    "ethereal"
+   ],
+   "answer": 1,
+   "explanation": "irreproachable：无可指责的；无过失的，与 unimpeachable（无可指责的；无可怀疑的；无懈可击的；无过失的，无罪的）同义。其余选项 inappreciable（微不足道的）、ethereal（优雅的；轻飘的；缥缈的；超凡的）、quintessential（精髓的，精萃的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-156",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: venal",
+   "options": [
+    "corrupt",
+    "hispanic",
+    "thorny",
+    "desirable"
+   ],
+   "answer": 0,
+   "explanation": "corrupt：腐败的，贪污的；堕落的；使腐烂；使堕落，使恶化；堕落，腐化；腐烂，与 venal（贪污的；用金钱买得的；贿赂的；贪赃枉法的）同义。其余选项 desirable（合意的人或事物；令人满意的；值得要的）、hispanic（西班牙的）、thorny（多刺的；痛苦的；令人苦恼的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-157",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: vilify",
+   "options": [
+    "prospect",
+    "impel",
+    "traduce",
+    "famish"
+   ],
+   "answer": 2,
+   "explanation": "traduce：中伤；诽谤；背叛，与 vilify（诽谤；中伤；轻视；贬低）同义。其余选项 prospect（前途；预期；景色；勘探，勘察；勘探，找矿）、famish（使挨饿；挨饿）、impel（推动；驱使；激励）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-158",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: vouch",
+   "options": [
+    "jibe",
+    "peak",
+    "stride",
+    "warrant"
+   ],
+   "answer": 3,
+   "explanation": "warrant：根据；证明；正当理由；委任状；保证；担保；批准；辩解，与 vouch（保证；证明；确定；担保；证明；传出庭作证）同义。其余选项 stride（大步；步幅；进展；跨过；大踏步走过；跨坐在…；跨；跨过；大步行走）、jibe（嘲笑；嘲弄；符合；相一致；；（=gibe）讥笑﹑ 嘲弄；嘲弄; 嘲讽；(=gybe) 顺风时将船帆自一舷转向另一舷以改变方向.）、peak（山峰；最高点；顶点；帽舌；最高的；最大值的；使达到最高点；使竖起；消瘦；到达最高点；变憔悴）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-159",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: warrant",
+   "options": [
+    "punctuate",
+    "guarantee",
+    "amaze",
+    "potshot"
+   ],
+   "answer": 1,
+   "explanation": "guarantee：保证；担保；保证人；保证书；抵押品；保证；担保，与 warrant（根据；证明；正当理由；委任状；保证；担保；批准；辩解）同义。其余选项 potshot（乱射；肆意抨击；肆意抨击；射击（potshoot的过去分词））、amaze（使吃惊）、punctuate（不时打断；强调；加标点于；加标点）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-160",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: warrantable",
+   "options": [
+    "justifiable",
+    "repetitive",
+    "behemoth",
+    "unsubstantiated"
+   ],
+   "answer": 0,
+   "explanation": "justifiable：可辩解的，有道理的；可证明为正当的，与 warrantable（可保证的, 可担保的, 可证明为正当的；[法] 可保证的, 可承认的, 正当的）同义。其余选项 repetitive（重复的）、unsubstantiated（未经证实的，无事实根据的）、behemoth（巨兽；河马；巨大的；高大的）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-SYN-161",
+   "category": "synonyms",
+   "question": "Choose the word closest in meaning to: writ",
+   "options": [
+    "cypress",
+    "virtue",
+    "micrology",
+    "mandate"
+   ],
+   "answer": 3,
+   "explanation": "mandate：授权；命令，指令；委托管理；受命进行的工作；授权；托管，与 writ（[法] 令状；文书；法院命令）同义。其余选项 virtue（美德；优点；贞操；功效）、cypress（[林] 柏树，柏木属植物（原产北美、欧、亚）；柏树枝（用作哀悼的标志））、micrology（显微学，拘于细节的研讨）均与题干词义不同。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-001",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: advocate",
+   "options": [
+    "recruit",
+    "stabilize",
+    "blockade",
+    "oppose"
+   ],
+   "answer": 3,
+   "explanation": "oppose：反对；对抗，抗争；反对，与 advocate（提倡者；支持者；律师；提倡，主张，拥护）意义相反。其余选项 blockade（阻塞；封锁）、recruit（招聘；新兵；新成员；复原；征募新兵；得到补充；恢复健康；补充；聘用；征募；使…恢复健康）、stabilize（使稳固，使安定；稳定，安定）均非 advocate 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-002",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: compensatory",
+   "options": [
+    "punitive",
+    "peak",
+    "generative",
+    "preordained"
+   ],
+   "answer": 0,
+   "explanation": "punitive：惩罚性的；刑罚的，与 compensatory（补偿的，赔偿的）意义相反。其余选项 generative（生殖的；生产的；有生殖力的；有生产力的）、peak（山峰；最高点；顶点；帽舌；最高的；最大值的；使达到最高点；使竖起；消瘦；到达最高点；变憔悴）、preordained（预先注定；预定（preordain的过去式和过去分词）；注定的；天命的）均非 compensatory 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-003",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: conviction",
+   "options": [
+    "ordinal",
+    "acquittal",
+    "creature",
+    "narcissist"
+   ],
+   "answer": 1,
+   "explanation": "acquittal：赦免；无罪开释；履行；尽职；（债务等的）清偿，与 conviction（定罪；确信；证明有罪；确信，坚定的信仰）意义相反。其余选项 narcissist（自我陶醉者）、creature（动物，生物；人；创造物）、ordinal（顺序的，依次的；[数] 序数）均非 conviction 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-004",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: culpable",
+   "options": [
+    "blameless",
+    "barbarous",
+    "unanimous",
+    "magenta"
+   ],
+   "answer": 0,
+   "explanation": "blameless：清白的；无可责备的；无过失的，与 culpable（有罪的；该责备的；不周到的；应受处罚的）意义相反。其余选项 unanimous（全体一致的；意见一致的；无异议的）、magenta（品红；洋红；红色苯胺染料；洋红色的；品红色的）、barbarous（野蛮的；残暴的）均非 culpable 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-005",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: falsify",
+   "options": [
+    "disquiet",
+    "verify",
+    "freckle",
+    "bribe"
+   ],
+   "answer": 1,
+   "explanation": "verify：核实；查证，与 falsify（伪造；篡改；歪曲；证明...虚假；撒谎）意义相反。其余选项 freckle（雀斑；斑点；使生雀斑；生雀斑）、bribe（贿赂；贿赂，收买；行贿）、disquiet（担心，不安；焦虑，忧虑；使不安；使担心，使忧虑）均非 falsify 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-006",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: felony",
+   "options": [
+    "ergograph",
+    "proximity",
+    "self-determination",
+    "misdemeanor"
+   ],
+   "answer": 3,
+   "explanation": "misdemeanor：轻罪；品行不端，与 felony（重罪）意义相反。其余选项 ergograph（肌力描记器，示功器; 测功计）、self-determination（民族自决；自我决定）、proximity（接近，[数]邻近；接近；接近度，距离；亲近）均非 felony 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-007",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: guilt",
+   "options": [
+    "governance",
+    "innocence",
+    "contumely",
+    "levee"
+   ],
+   "answer": 1,
+   "explanation": "innocence：清白，无罪；天真无邪，与 guilt（犯罪，过失；内疚）意义相反。其余选项 levee（堤坝（码头）；（旧时君主或显贵的）早晨接见；为…筑堤）、contumely（侮辱；无礼；傲慢）、governance（管理；统治；支配）均非 guilt 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-008",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: illicit",
+   "options": [
+    "doddering",
+    "hypodermic",
+    "weightless",
+    "legitimate"
+   ],
+   "answer": 3,
+   "explanation": "legitimate：合法的；正当的；合理的；正统的；使合法；认为正当（等于legitimize），与 illicit（违法的；不正当的）意义相反。其余选项 hypodermic（皮下注射；皮下注射器；皮下的）、weightless（失重的；无重量的）、doddering（蹒跚而行；摇晃；变衰弱（dodder的ing形式）；蹒跚的；震颤的；衰老的）均非 illicit 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-009",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: inherit",
+   "options": [
+    "slaver",
+    "bequeath",
+    "reference",
+    "alliterate"
+   ],
+   "answer": 1,
+   "explanation": "bequeath：遗赠；把…遗赠给；把…传下去，与 inherit（继承；遗传而得；成为继承人）意义相反。其余选项 slaver（口水；奴隶贩卖船；奴隶商人；谄媚；诱骗女子为娼者；淌口水弄湿；淌口水弄脏；淌口水）、alliterate（押头韵；押头韵；用头韵体作）、reference（参考，参照；涉及，提及；参考书目；介绍信；证明书；引用）均非 inherit 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-010",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: negligence",
+   "options": [
+    "personification",
+    "spiritual",
+    "sluice",
+    "diligence"
+   ],
+   "answer": 3,
+   "explanation": "diligence：勤奋，勤勉；注意的程度，与 negligence（疏忽；忽视；粗心大意）意义相反。其余选项 personification（人格化；化身；拟人法（一种修辞手法）；象征）、spiritual（圣歌（尤指美国南部黑人的）；精神的，心灵的）、sluice（水闸；蓄水；洗矿槽；冲洗；开闸放水；奔流）均非 negligence 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-011",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: oust",
+   "options": [
+    "engineer",
+    "install",
+    "parasitize",
+    "shun"
+   ],
+   "answer": 1,
+   "explanation": "install：安装；任命；安顿，与 oust（驱逐；剥夺；取代）意义相反。其余选项 engineer（工程师；工兵；火车司机；设计；策划；精明地处理；设计；建造）、shun（避开，避免；回避）、parasitize（寄生于；寄生感染；侵害（等于parasitise））均非 oust 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-012",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: plaintiff",
+   "options": [
+    "termite",
+    "defendant",
+    "parka",
+    "simile"
+   ],
+   "answer": 1,
+   "explanation": "defendant：被告；辩护的；为自己辩护的，与 plaintiff（原告）意义相反。其余选项 termite（[昆] 白蚁）、simile（明喻；直喻）、parka（（户外穿着用的）派克大衣；皮制大衣）均非 plaintiff 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  },
+  {
+   "id": "LAW-ANT-013",
+   "category": "antonyms",
+   "question": "Choose the word most nearly opposite in meaning to: violate",
+   "options": [
+    "egress",
+    "comply",
+    "baffle",
+    "mint"
+   ],
+   "answer": 1,
+   "explanation": "comply：遵守；顺从，遵从；答应，与 violate（违反；侵犯，妨碍；亵渎）意义相反。其余选项 egress（外出；出口；使外出；外出）、mint（薄荷；[金融] 造币厂，巨款；铸造，铸币；完美的）、baffle（挡板；困惑；使…困惑；使…受挫折；用挡板控制；做徒劳挣扎）均非 violate 的反义词。",
+   "source": "GRE/GMAT 词库（法律相关子集）",
+   "created_at": "2026-12-01T00:00:00+00:00"
+  }
+ ]
+}
