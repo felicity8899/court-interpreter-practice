@@ -298,7 +298,8 @@ def now_iso() -> str:
 
 class StartExamRequest(BaseModel):
     count: int | None = None  # None = all questions in the bank
-    mode: str = "random"  # "random" or "full" (full-length 135 mock)
+    mode: str = "random"  # "random", "full" (full-length 135 mock), or "category" (word-category drill)
+    category: str | None = None  # required for mode="category"
 
 
 def sample_full_mock() -> tuple[list[str], dict[str, int]]:
@@ -350,6 +351,15 @@ CATEGORIES = [
     "sequence",
     "professional-conduct",
     "ethical-scenarios",
+]
+
+# Word categories available for targeted drills （专项练习）: the four
+# vocabulary categories. Only these may be used with mode="category".
+DRILL_CATEGORIES = [
+    "synonyms",
+    "antonyms",
+    "synonyms-in-context",
+    "idioms",
 ]
 
 # The real NCSC written exam: 135 questions, 2h15m. The full-mock mode
@@ -426,8 +436,11 @@ def start_exam(req: StartExamRequest):
     """Start a new timed mock exam. Random mode shuffles the bank and takes
     `count` questions (all of them if count is None). Full mode
     (mode="full") samples exactly the real exam's per-section counts
-    (135 questions, 2h15m). If the bank is smaller than requested, all
-    available questions are used and `truncated` is True."""
+    (135 questions, 2h15m). Category mode (mode="category") drills one
+    word category (synonyms, antonyms, synonyms-in-context, or idioms):
+    it samples only questions of that category, defaulting to all of
+    them, at 1 minute per question. If the bank is smaller than
+    requested, all available questions are used and `truncated` is True."""
     if not BANK:
         raise HTTPException(status_code=400, detail="Question bank is empty.")
     exam_id = uuid.uuid4().hex[:12]
@@ -443,6 +456,31 @@ def start_exam(req: StartExamRequest):
                 detail="The question bank has no questions in the "
                 "full-mock sections yet.",
             )
+    elif req.mode == "category":
+        if req.category not in DRILL_CATEGORIES:
+            raise HTTPException(
+                status_code=400,
+                detail="Category drills are only available for: "
+                + ", ".join(DRILL_CATEGORIES)
+                + ".",
+            )
+        pool = [
+            qid for qid, q in BANK.items()
+            if q.get("category") == req.category
+        ]
+        requested = req.count if req.count is not None else len(pool)
+        if requested < 1:
+            raise HTTPException(status_code=400, detail="Count must be at least 1.")
+        random.shuffle(pool)
+        chosen = pool[:requested]
+        total = len(chosen)
+        time_limit = total * SECONDS_PER_QUESTION
+        section_counts = None
+        if total == 0:
+            raise HTTPException(
+                status_code=400,
+                detail=f"No questions in category: {req.category}.",
+            )
     elif req.mode == "random":
         requested = req.count if req.count is not None else len(BANK)
         if requested < 1:
@@ -455,7 +493,7 @@ def start_exam(req: StartExamRequest):
         section_counts = None
     else:
         raise HTTPException(
-            status_code=400, detail='mode must be "random" or "full".'
+            status_code=400, detail='mode must be "random", "full", or "category".'
         )
     conn = get_db()
     conn.execute(
@@ -469,6 +507,7 @@ def start_exam(req: StartExamRequest):
     return {
         "exam_id": exam_id,
         "mode": req.mode,
+        "category": req.category if req.mode == "category" else None,
         "total": total,
         "requested": requested,
         "truncated": total < requested,

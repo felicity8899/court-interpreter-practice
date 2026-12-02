@@ -30,6 +30,18 @@ const CATEGORY_LABELS = {
 };
 const catLabel = (c) => CATEGORY_LABELS[c] || c;
 
+// Word categories available for targeted drills （专项练习）.
+const DRILL_CATEGORIES = ["synonyms", "antonyms", "synonyms-in-context", "idioms"];
+let selectedDrillCategory = "synonyms";
+
+// Short label for an exam's mode, shown in the exam bar, result,
+// history, and debrief views.
+function examModeLabel(mode, category) {
+  if (mode === "full") return "全真模拟 Full Mock";
+  if (mode === "category") return `专项练习 · ${catLabel(category)} Drill`;
+  return "";
+}
+
 let exam = null;        // { exam_id, mode, questions, answers, index, total, timeLimit, startedAt, pausedTotal, paused, pauseStartedAt }
 let timerId = null;
 let lastSaveAt = 0;
@@ -115,10 +127,46 @@ async function loadBankInfo() {
     $("bank-info").textContent =
       `题库共 ${info.total} 题（内置 ${info.builtin} + 自加 ${info.user_added}）· Bank: ${info.total} questions` +
       (cats ? ` — ${cats}` : "");
+    renderDrillCards(info.categories || {});
   } catch (e) {
     $("bank-info").textContent = "题库加载失败 Failed to load question bank: " + e.message;
   }
 }
+
+// ---------------------------------------------------------------- targeted drills （专项练习）
+
+function renderDrillCards(categories) {
+  const box = $("drill-cards");
+  box.innerHTML = DRILL_CATEGORIES.map((c) => `
+    <button class="drill-card ${c === selectedDrillCategory ? "selected" : ""}" data-category="${c}">
+      ${escapeHtml(catLabel(c))}
+      <span class="drill-count">${categories[c] || 0} 题 · ${categories[c] || 0} questions</span>
+    </button>`).join("");
+  box.querySelectorAll(".drill-card").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      selectedDrillCategory = btn.dataset.category;
+      box.querySelectorAll(".drill-card").forEach((b) =>
+        b.classList.toggle("selected", b === btn));
+    });
+  });
+}
+
+$("drill-start-btn").addEventListener("click", async () => {
+  $("drill-error").textContent = "";
+  const selected = document.querySelector('input[name="drill-count"]:checked').value;
+  const body = { mode: "category", category: selectedDrillCategory };
+  if (selected !== "all") body.count = parseInt(selected, 10);
+  try {
+    const data = await api("/api/exams", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    beginExam(data);
+  } catch (e) {
+    $("drill-error").textContent = "开始练习失败： " + e.message;
+  }
+});
 
 async function refreshWrongCount() {
   try {
@@ -135,6 +183,7 @@ function saveProgress() {
     localStorage.setItem(IN_PROGRESS_KEY, JSON.stringify({
       exam_id: exam.exam_id,
       mode: exam.mode,
+      category: exam.category || null,
       questions: exam.questions,
       answers: exam.answers,
       index: exam.index,
@@ -166,8 +215,9 @@ function checkResumeBanner() {
     return;
   }
   const answered = Object.keys(snap.answers || {}).length;
+  const modeLabel = examModeLabel(snap.mode, snap.category);
   $("resume-info").textContent =
-    `${snap.mode === "full" ? "全真模拟 Full mock" : "模拟考试 Mock exam"} · ` +
+    `${modeLabel ? modeLabel + " · " : "模拟考试 Mock exam · "}` +
     `第 ${snap.index + 1} / ${snap.total} 题 · 已答 ${answered} 题 · 已用 ${fmtClock(snap.elapsedAtSave || 0)}`;
   banner.classList.remove("hidden");
 }
@@ -194,6 +244,7 @@ $("resume-btn").addEventListener("click", async () => {
   exam = {
     exam_id: snap.exam_id,
     mode: snap.mode || "random",
+    category: snap.category || null,
     questions: snap.questions,
     answers: snap.answers || {},
     index: snap.index || 0,
@@ -232,35 +283,45 @@ $("start-btn").addEventListener("click", async () => {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body),
     });
-    exam = {
-      exam_id: data.exam_id,
-      mode: data.mode || "random",
-      questions: data.questions,
-      answers: {},
-      index: 0,
-      total: data.total,
-      timeLimit: data.time_limit_seconds,
-      startedAt: Date.now(),
-      pausedTotal: 0,
-      paused: false,
-      pauseStartedAt: null,
-    };
-    $("exam-truncated").classList.toggle("hidden", !data.truncated);
-    if (data.truncated) {
-      $("exam-truncated").textContent = data.mode === "full"
-        ? `题库中部分分类题目不足，本次全真模拟共 ${data.total} 题（应为 135 题）。Some sections are short of questions; this full mock has ${data.total} questions (expected 135).`
-        : `题库只有 ${data.total} 题，已用全部题库出题（请求 ${data.requested} 题）。` +
-          ` The bank has only ${data.total} questions; all were used (requested ${data.requested}).`;
-    }
-    resetPauseUI();
-    startTimer();
-    renderQuestion();
-    showView("exam");
-    saveProgress();
+    beginExam(data);
   } catch (e) {
     $("start-error").textContent = "开始考试失败： " + e.message;
   }
 });
+
+// Start the shared exam runner (timer, pause, submit, debrief) with a
+// freshly started exam — used by both mock exams and category drills.
+function beginExam(data) {
+  exam = {
+    exam_id: data.exam_id,
+    mode: data.mode || "random",
+    category: data.category || null,
+    questions: data.questions,
+    answers: {},
+    index: 0,
+    total: data.total,
+    timeLimit: data.time_limit_seconds,
+    startedAt: Date.now(),
+    pausedTotal: 0,
+    paused: false,
+    pauseStartedAt: null,
+  };
+  $("exam-truncated").classList.toggle("hidden", !data.truncated);
+  if (data.truncated) {
+    $("exam-truncated").textContent = data.mode === "full"
+      ? `题库中部分分类题目不足，本次全真模拟共 ${data.total} 题（应为 135 题）。Some sections are short of questions; this full mock has ${data.total} questions (expected 135).`
+      : data.mode === "category"
+        ? `该分类只有 ${data.total} 题，已用全部题目出题（请求 ${data.requested} 题）。` +
+          ` This category has only ${data.total} questions; all were used (requested ${data.requested}).`
+        : `题库只有 ${data.total} 题，已用全部题库出题（请求 ${data.requested} 题）。` +
+          ` The bank has only ${data.total} questions; all were used (requested ${data.requested}).`;
+  }
+  resetPauseUI();
+  startTimer();
+  renderQuestion();
+  showView("exam");
+  saveProgress();
+}
 
 // Elapsed exam time in ms, excluding time spent paused.
 function examElapsedMs() {
@@ -344,8 +405,9 @@ $("overlay-resume-btn").addEventListener("click", resumeExam);
 
 function renderQuestion() {
   const q = exam.questions[exam.index];
+  const modeLabel = examModeLabel(exam.mode, exam.category);
   $("exam-progress").textContent =
-    `${exam.mode === "full" ? "全真模拟 Full Mock · " : ""}` +
+    `${modeLabel ? modeLabel + " · " : ""}` +
     `第 ${exam.index + 1} / ${exam.total} 题 · Question ${exam.index + 1} of ${exam.total}`;
   const picked = exam.answers[q.id];
   $("question-box").innerHTML = `
@@ -387,6 +449,7 @@ $("submit-btn").addEventListener("click", async () => {
   const timeLimit = exam.timeLimit;
   const examId = exam.exam_id;
   const examMode = exam.mode;
+  const examCategory = exam.category;
   try {
     const data = await api(`/api/exams/${examId}/submit`, {
       method: "POST",
@@ -401,8 +464,9 @@ $("submit-btn").addEventListener("click", async () => {
     lastExamTime = { elapsed, timeLimit };
     $("result-score").textContent =
       `得分 Score: ${data.score} / ${data.total} (${data.total ? Math.round(100 * data.score / data.total) : 0}%)`;
+    const modeLabel = examModeLabel(examMode, examCategory);
     $("result-time").textContent =
-      `${examMode === "full" ? "全真模拟 Full Mock · " : ""}` +
+      `${modeLabel ? modeLabel + " · " : ""}` +
       `用时 ${fmtClock(elapsed)}（限时 ${fmtClock(timeLimit)}）· Time used ${fmtClock(elapsed)} of ${fmtClock(timeLimit)}` +
       (elapsed > timeLimit ? " · 超时 overtime" : "");
     $("result-breakdown").innerHTML = data.results.map(renderResultItem).join("");
@@ -541,7 +605,7 @@ async function loadHistory() {
     list.innerHTML = exams.map((e) => `
       <div class="history-row ${e.status === "submitted" ? "clickable" : ""}" data-exam="${e.exam_id}">
         <span>${fmtDate(e.submitted_at || e.started_at)} · ${e.question_count} 题` +
-        (e.mode === "full" ? " · 全真模拟" : "") +
+        (e.mode === "full" ? " · 全真模拟" : e.mode === "category" ? " · 专项练习" : "") +
         (e.elapsed_seconds != null ? ` · 用时 ${fmtClock(e.elapsed_seconds)}` : "") + `</span>
         <span>${e.status === "submitted"
           ? `<strong>${e.score} / ${e.question_count}</strong> (${Math.round(100 * e.score / e.question_count)}%)`
@@ -601,8 +665,9 @@ async function loadDebrief(examId) {
       return;
     }
     debrief = { examId, results: d.results, filter: "all" };
+    const modeLabel = examModeLabel(d.mode, d.results[0] && d.results[0].category);
     $("debrief-meta").textContent =
-      `${d.mode === "full" ? "全真模拟 Full Mock · " : ""}` +
+      `${modeLabel ? modeLabel + " · " : ""}` +
       `${fmtDate(d.submitted_at)} · ${d.question_count} 题 · ` +
       (d.elapsed_seconds != null ? `用时 ${fmtClock(d.elapsed_seconds)} · ` : "") +
       `限时 ${fmtClock(d.time_limit_seconds)}`;

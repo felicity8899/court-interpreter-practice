@@ -43,6 +43,19 @@
     The full mock follows the real exam structure: Part I 75 questions, Part II 60 questions, 2 hours 15 minutes.</p>
     <button id="start-btn" class="primary">开始考试 Start Exam</button>
     <p id="start-error" class="error"></p>
+
+    <hr>
+    <h2>专项练习 Targeted Practice</h2>
+    <p class="muted">只练一个词类：同义词、反义词、语境同义词或习语。每题同样约 1 分钟，答错的题会进入错题本。<br>
+    Drill one word category at a time — synonyms, antonyms, synonyms in context, or idioms. Same ~1 minute per question; wrong answers go to the wrong-answer set just like mock exams.</p>
+    <div id="drill-cards" class="drill-grid"></div>
+    <div class="count-row">
+      <label><input type="radio" name="drill-count" value="10" checked> 10 题</label>
+      <label><input type="radio" name="drill-count" value="20"> 20 题</label>
+      <label><input type="radio" name="drill-count" value="all"> 全部 All</label>
+    </div>
+    <button id="drill-start-btn" class="primary">开始专项练习 Start Drill</button>
+    <p id="drill-error" class="error"></p>
   </section>
 
   <!-- Exam in progress -->
